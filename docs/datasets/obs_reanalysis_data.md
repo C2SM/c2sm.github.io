@@ -193,8 +193,8 @@
     /net/atmos/data/cerra/processed/v1/
     ```
 
-- Size: 8.56 TB :material-information-outline:{ title="last updated: 2026-11-21 04:06:21" }
-- Number of files: 4,014 :material-information-outline:{ title="last updated: 2026-11-21 04:06:21" }
+- Size: 8.25 TB :material-information-outline:{ title="last updated: 2026-11-28 04:05:48" }
+- Number of files: 2,363 :material-information-outline:{ title="last updated: 2026-11-28 04:05:48" }
 - Access: direct
 - Status: updated
 - Time period: 1985-2020
@@ -242,8 +242,8 @@
     /net/atmos/data/cerra-land/processed/v1/
     ```
 
-- Size: 1.78 TB :material-information-outline:{ title="last updated: 2026-11-21 04:06:21" }
-- Number of files: 1,220 :material-information-outline:{ title="last updated: 2026-11-21 04:06:21" }
+- Size: 1.77 TB :material-information-outline:{ title="last updated: 2026-11-28 04:05:48" }
+- Number of files: 1,215 :material-information-outline:{ title="last updated: 2026-11-28 04:05:48" }
 - Access: direct
 - Status: updated
 - Time period: 1985-2020
@@ -301,8 +301,8 @@
     /nfs/atmos/c2sm/era5/processed/
     ```
 
-- Size: 46.73 TB :material-information-outline:{ title="last updated: 2026-11-21 05:11:29" }
-- Number of files: 141,116 :material-information-outline:{ title="last updated: 2026-11-21 05:11:29" }
+- Size: 23.74 TB :material-information-outline:{ title="last updated: 2026-11-28 05:15:35" }
+- Number of files: 48,281 :material-information-outline:{ title="last updated: 2026-11-28 05:15:35" }
 - Access: direct
 - Status: updated
 - Time period: v1: 1940-2022, v2: 1980-2023, v3: 1940-present
@@ -317,7 +317,7 @@
   `orog`{ title="fx (native)" },
   `pr`{ title="day (native): 194001-202607, mon (native): 194012-202607" },
   `ps`{ title="day (native): 194001-202607, mon (native): 194012-202607" },
-  `psl`{ title="day (05x05): 195001-202212, day (native): 202401-202607, mon (05x05): 195001-202212, mon (native): 202401-202607" },
+  `psl`{ title="day (05x05): 195001-202212, day (native): 194001-202607, mon (05x05): 195001-202212, mon (native): 194001-202607" },
   `rlds`{ title="day (native): 194001-202607, mon (native): 194001-202607" },
   `rls`{ title="day (native): 194001-202312, mon (native): 194012-202312" },
   `rsds`{ title="day (native): 194001-202607, mon (native): 194012-202607" },
@@ -353,8 +353,8 @@
     /net/atmos/data/era5-land_cds/processed/v1/
     ```
 
-- Size: 8.9 TB :material-information-outline:{ title="last updated: 2026-11-21 05:11:29" }
-- Number of files: 2,012 :material-information-outline:{ title="last updated: 2026-11-21 05:11:29" }
+- Size: 8.89 TB :material-information-outline:{ title="last updated: 2026-11-28 05:15:36" }
+- Number of files: 2,000 :material-information-outline:{ title="last updated: 2026-11-28 05:15:36" }
 - Access: direct
 - Status: updated
 - Time period: 1950-present
