@@ -26,9 +26,9 @@ Four different time periods are available:
 
 * Evaluation: ca. 2000-2009 (varies for some models)
 * Historical: ca. 1996-2005 (varies for some models)
-* RCP8.5: 2041-2050 and 2090-2099 (not all modelling groups run both time periods)
+* RCP8.5: 2041-2050 and 2090-2099 (not all modeling groups run both time periods)
 
-Each modelling group performed an evaluation run (precipitation is described in Ban et al. 2021).
+Each modeling group performed an evaluation run (precipitation is described in Ban et al. 2021).
 Not all groups continued with historical and rcp8.5 runs.
 The groups running WRF joined together to run historical and scenario runs (therefore they were sometimes run on
 different machines).

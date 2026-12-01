@@ -8,7 +8,7 @@ initial conditions (IC) for ICON-LAM simulations.
 
 ## Repository
 
-In order to get access to the [DWD ICON Tools repository hosted on the C2SM GitHub organisation :material-open-in-new:](https://github.com/C2SM/icontools){:target="_blank"},
+In order to get access to the [DWD ICON Tools repository hosted on the C2SM GitHub organization :material-open-in-new:](https://github.com/C2SM/icontools){:target="_blank"},
 please contact your group's technical contact. They will be responsible for adding you to the appropriate user group.
 
 ## Web Interface

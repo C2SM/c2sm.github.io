@@ -17,7 +17,7 @@ Further information about the ICON model can be found at the [official web page 
 
 ## Support status
 
-C2SM facilitates the utilisation of ICON on the
+C2SM facilitates the utilization of ICON on the
 [Alps :material-open-in-new:](https://www.cscs.ch/computers/alps){:target="_blank"} and
 [Euler :material-open-in-new:](https://scicomp.ethz.ch/wiki/Euler){:target="_blank"} computing platforms for the CPU and
 GPU architectures.
