@@ -4,3 +4,4 @@
 * [CORDEX-FPSCONV Data](cordex_fpsconv_data.md)
 * [ECMWF Data Cube](ecmwf_data_cube.md)
 * [Swiss Climate Change Scenarios](ch2011.md)
+* [ICON Input Data](icon_input_data.md)

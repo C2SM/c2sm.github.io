@@ -22,4 +22,12 @@ assignment procedure.
 
     [:octicons-arrow-right-24: Task Assignment](assignment.md)
 
+- :material-handshake-outline:{ .lg .middle } **NCCR CLIM+**
+
+    ---
+
+    How to request and track tasks for the NCCR CLIM+ project.
+
+    [:octicons-arrow-right-24: NCCR CLIM+](climplus.md)
+
 </div>
