@@ -33,9 +33,6 @@ distributed among the following areas:
 - [Ruth
   Lorenz :material-open-in-new:](https://c2sm.ethz.ch/the-center/people/person-detail.html?persid=112356){:target="_blank"}
   (CHN M 15.1)
-- [Alitzel Macías
-  Infante :material-open-in-new:](https://c2sm.ethz.ch/the-center/people/person-detail.html?persid=334696){:target="_blank"}
-  (CHN M 15.1)
 - [Anna Merrifield
   Könz :material-open-in-new:](https://c2sm.ethz.ch/the-center/people/person-detail.html?persid=250725){:target="_blank"}
   (CHN M 15.1)
@@ -45,6 +42,8 @@ distributed among the following areas:
 - [Mikael
   Stellio :material-open-in-new:](https://c2sm.ethz.ch/the-center/people/person-detail.html?persid=226434){:target="_blank"}
   (CHN M 15.2)
+- [Martin
+  Wegmann :material-open-in-new:](https://c2sm.ethz.ch/the-center/people/person-detail.html?persid=177167){:target="_blank"}
 
 ### Further staff
 
