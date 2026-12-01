@@ -11,6 +11,7 @@
 * HPC Utilities
     * [Spack-C2SM](spack.md)
     * [Scaling Analysis](scaling_analysis.md)
+    * [runhealth](runhealth.md)
 * Web Tools
     * [Zephyr](zephyr.md)
     * [Zonda](zonda.md)

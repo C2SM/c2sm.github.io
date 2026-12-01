@@ -92,6 +92,14 @@ C2SM supports a set of pre- and postprocessing tools on different high-performan
 
     [:octicons-arrow-right-24: Scaling Analysis](scaling_analysis.md)
 
+- :material-heart-pulse:{ .lg .middle } **runhealth**
+
+    ---
+
+    Analyzes HPC batch job logs and reports on the outcome and performance of each run, with profiles for ICON.
+
+    [:octicons-arrow-right-24: runhealth](runhealth.md)
+
 </div>
 
 ## Web Tools
