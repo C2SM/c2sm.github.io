@@ -3,7 +3,7 @@
 
 ## Core Team
 
-The C2SM Core Team - or C2SM's Executive Office - currently employs six scientific programmers. Their work is
+The C2SM Core Team - or C2SM's Executive Office - currently employs eight scientific programmers. Their work is
 distributed among the following areas:
 
 - Tasks from the Working Groups
@@ -44,6 +44,7 @@ distributed among the following areas:
   (CHN M 15.2)
 - [Martin
   Wegmann :material-open-in-new:](https://c2sm.ethz.ch/the-center/people/person-detail.html?persid=177167){:target="_blank"}
+  (CHN M 15.1)
 
 ### Further staff
 
