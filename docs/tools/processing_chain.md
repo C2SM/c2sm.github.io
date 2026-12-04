@@ -17,7 +17,7 @@ code into Python,
 making it more flexible and easier to maintain.
 
 Since 2021, the Processing Chain has been distributed to the entire C2SM
-community and is being hosted on the [C2SM GitHub organisation :material-open-in-new:](https://github.com/C2SM/processing-chain/){:target="_blank"}.
+community and is being hosted on the [C2SM GitHub organization :material-open-in-new:](https://github.com/C2SM/processing-chain/){:target="_blank"}.
 
 If you need any help, please contact [Michael Jähn :material-open-in-new:](https://c2sm.ethz.ch/the-center/people/person-detail.html?persid=286091){:target="_blank"}.
 
@@ -33,7 +33,7 @@ If you need any help, please contact [Michael Jähn :material-open-in-new:](http
 
 ## Code and Documentation
 
-- [Processing Chain at the C2SM Github organisation :material-open-in-new:](https://github.com/C2SM/processing-chain){:target="_blank"}
+- [Processing Chain at the C2SM Github organization :material-open-in-new:](https://github.com/C2SM/processing-chain){:target="_blank"}
 - [Documentation :material-open-in-new:](https://c2sm.github.io/processing-chain/latest/){:target="_blank"}
 
 ## Other Resources

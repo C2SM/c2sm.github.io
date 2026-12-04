@@ -9,5 +9,5 @@ Moreover, it encourages interactions and collaboration with research groups from
 
 To receive the invitation emails for the C2SM ICON Meeting, you need to be subscribed to the [C2SM ICON mailing list](../../models/icon/index.md#mailing-list).
 
-In case you have any questions or suggestions, contact the meeting organiser,
+In case you have any questions or suggestions, contact the meeting organizer,
 [Michael Jähn :material-open-in-new:](https://c2sm.ethz.ch/the-center/people/person-detail.html?persid=286091){:target="_blank"}.

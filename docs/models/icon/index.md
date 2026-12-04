@@ -17,7 +17,7 @@ Further information about the ICON model can be found at the [official web page 
 
 ## Support status
 
-C2SM facilitates the utilisation of ICON on the
+C2SM facilitates the utilization of ICON on the
 [Alps :material-open-in-new:](https://www.cscs.ch/computers/alps){:target="_blank"} and
 [Euler :material-open-in-new:](https://scicomp.ethz.ch/wiki/Euler){:target="_blank"} computing platforms for the CPU and
 GPU architectures.
@@ -55,9 +55,10 @@ In the [Tools](../../tools/index.md) section, you will find relevant tools for w
 * [**EXTPAR** :material-open-in-new:](https://c2sm.github.io/extpar){:target="_blank"}: External parameters for the ICON
   grid (preprocessing)
 * [**Processing Chain**](../../tools/processing_chain.md): Python workflow tool for ICON
+* [**Sirocco**](../../tools/sirocco.md): Python workflow tool for climate and weather applications
 * [**Spack**](../../tools/spack.md): Package manager for installing ICON
 * [**SPICE**](../../tools/spice.md): Starter package for ICON-CLM experiments
-* [**Zonda**](../../tools/zonda.md): Web interface for genarating EXTPAR data on the ICON grid
+* [**Zonda**](../../tools/zonda.md): Web interface for generating EXTPAR data on the ICON grid
 
 ## Projects
 
