@@ -30,13 +30,14 @@ C2SM supports a set of pre- and postprocessing tools on different high-performan
 
 <div class="grid cards" markdown>
 
-- :material-chili-hot:{ .lg .middle } **SPICE**
+- :material-graph-outline:{ .lg .middle } **Sirocco**
 
     ---
 
-    Starter Package for ICON-CLM Experiments — handles pre-processing, namelist setup, simulation and archiving.
+    Python workflow tool for climate and weather applications on HPC systems, with workflows described as a graph of
+    tasks and data in YAML.
 
-    [:octicons-arrow-right-24: SPICE](spice.md)
+    [:octicons-arrow-right-24: Sirocco](sirocco.md)
 
 - :material-pipe:{ .lg .middle } **Processing Chain**
 
@@ -46,14 +47,13 @@ C2SM supports a set of pre- and postprocessing tools on different high-performan
 
     [:octicons-arrow-right-24: Processing Chain](processing_chain.md)
 
-- :material-graph-outline:{ .lg .middle } **Sirocco**
+- :material-chili-hot:{ .lg .middle } **SPICE**
 
     ---
 
-    Python workflow tool for climate and weather applications on HPC systems, with workflows described as a graph of
-    tasks and data in YAML.
+    Starter Package for ICON-CLM Experiments — handles pre-processing, namelist setup, simulation and archiving.
 
-    [:octicons-arrow-right-24: Sirocco](sirocco.md)
+    [:octicons-arrow-right-24: SPICE](spice.md)
 
 </div>
 
@@ -91,6 +91,14 @@ C2SM supports a set of pre- and postprocessing tools on different high-performan
     Automates creation of multiple ICON run scripts with varying node counts to assess strong scaling performance.
 
     [:octicons-arrow-right-24: Scaling Analysis](scaling_analysis.md)
+
+- :material-heart-pulse:{ .lg .middle } **runhealth**
+
+    ---
+
+    Analyzes HPC batch job logs and reports on the outcome and performance of each run, with profiles for ICON.
+
+    [:octicons-arrow-right-24: runhealth](runhealth.md)
 
 </div>
 

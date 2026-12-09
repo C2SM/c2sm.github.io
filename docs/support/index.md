@@ -22,4 +22,12 @@ on supported HPC systems.
 
     [:octicons-arrow-right-24: Support Status](status.md)
 
+- :material-handshake-outline:{ .lg .middle } **NCCR CLIM+**
+
+    ---
+
+    Where to ask questions and get help related to the NCCR CLIM+ project.
+
+    [:octicons-arrow-right-24: NCCR CLIM+](climplus.md)
+
 </div>

@@ -7,7 +7,7 @@ categories:
 
 # Visual Update
 
-We are pleased to announce that our website has a new design as of today! With this change, we are trying to standardise
+We are pleased to announce that our website has a new design as of today! With this change, we are trying to standardize
 the documentation we provide to the C2SM community.  Although the look has changed, you should be able to find all the
 necessary information as before, as the general menu structure has been maintained.
 

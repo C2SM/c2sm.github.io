@@ -1,6 +1,6 @@
 # Events
 
-C2SM organises the following [technical events :material-open-in-new:](https://c2sm.ethz.ch/education/technical-training.html){:target="_blank"}:
+C2SM organizes the following [technical events :material-open-in-new:](https://c2sm.ethz.ch/education/technical-training.html){:target="_blank"}:
 
 <div class="grid cards" markdown>
 
@@ -33,7 +33,7 @@ C2SM organises the following [technical events :material-open-in-new:](https://c
 
     ---
 
-    Two-day course on visualisation programming in Python, with examples from climate research.
+    Two-day course on visualization programming in Python, with examples from climate research.
 
     [:octicons-arrow-right-24: Python Visualisation Course](pyvis.md)
 

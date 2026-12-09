@@ -60,4 +60,12 @@ you with your request.
 
     [:octicons-arrow-right-24: Swiss Climate Change Scenarios](ch2011.md)
 
+- :material-database-arrow-right-outline:{ .lg .middle } **ICON Input Data**
+
+    ---
+
+    Input, testing and reference data pools for ICON on Säntis, Balfrin and Euler.
+
+    [:octicons-arrow-right-24: ICON Input Data](icon_input_data.md)
+
 </div>

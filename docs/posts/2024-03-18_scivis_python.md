@@ -3,7 +3,7 @@ date:
   created: 2024-03-18
 categories:
   - Workshop
-  - Visualisation
+  - Visualization
 ---
 
 # Scientific Visualisation using Python
