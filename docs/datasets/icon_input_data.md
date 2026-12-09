@@ -30,51 +30,51 @@ On Säntis, all ICON input and reference data is collected in the project `cws01
 │   ├── ci-python-image/                     # Squashfs file for Python environment
 │   └── testing-input-data/                  # Input data for CI (git lfs repo)
 ├── input/                                   # All input data
+│   ├── cesm2icon/                           # CESM data for generating ICON boundary conditions
 │   ├── icon/                                # ICON-specific input
-│   │   ├── clm/                             # ICON-CLM input
-│   │   │   ├── independent/                 # Input independent of case/domain
-│   │   │   │   ├── aerosols/                # ICON-CLM aerosol input datasets
-│   │   │   │   ├── gcm/                     # Global climate model boundary data
-│   │   │   │   └── rcm/                     # Regional climate model boundary data
-│   │   │   └── europe11/                    # EURO-CORDEX 0.11° domain-specific input
-│   │   │       ├── aerosols/
-│   │   │       ├── gcm/
-│   │   │       └── rcm/
+│   │   ├── common/                          # Grid-independent input
+│   │   │   ├── aerosol_volcanic_cmip6/      # Volcanic aerosols
+│   │   │   ├── greenhouse_gases/            # Greenhouse gas scenarios, Cariolle ozone
+│   │   │   ├── MACv2_simple_plumes_merged/  # Anthropogenic aerosol plumes
+│   │   │   ├── radiation/                   # RRTMGP gas optics
+│   │   │   └── solar_radiation/             # Solar irradiance
 │   │   ├── global/                          # ICON global model input
-│   │   │   ├── grids/                       # ICON global grids at different resolutions
-│   │   │   │   ├── atmo/
-│   │   │   │   │   ├── 0033-0017/
-│   │   │   │   │   │   ├── hd/
-│   │   │   │   │   │   │   ├── hdpara_r2b8_0033_0016_mc_maxl_v1.nc
-│   │   │   │   │   │   │   ├── hdstart_r2b8_0033_0016_v1.nc
-│   │   │   │   │   │   │   └── r0002/
-│   │   │   │   │   │   │       ├── hdpara_r2b8_0033_0016_mc_maxl_s_v1.nc
-│   │   │   │   │   │   │       ├── hdstart_r2b8_0033_0016_from_restart_ngc4006_20300101.nc
-│   │   │   │   │   │   │       └── hdstart_r2b8_0033_0016_mc_maxl_s_v1_1.nc
-│   │   │   │   │   │   └── land/
-│   │   │   │   │   │       └── rcscs/
-│   │   │   │   │   │           └── *.nc
-│   │   │   │   │   ├── .../
-│   │   │   │   │   ├── R02B04_0013/
-│   │   │   │   │   │   └── icon_grid_0013_R02B04_G.nc
-│   │   │   │   │   ├── R02B05_0019/
-│   │   │   │   │   │   ├── icon_grid_0019_R02B05_G.nc
-│   │   │   │   │   │   ├── aerosol_kinne/       # Aerosol climatologies
-│   │   │   │   │   │   ├── external_parameter/  # Surface and land-sea mask data
-│   │   │   │   │   │   ├── initial_conditions/  # Initial state for atmosphere/ocean
-│   │   │   │   │   │   ├── ozone/               # Ozone datasets
-│   │   │   │   │   │   ├── ozone_old/           # Legacy ozone datasets
-│   │   │   │   │   │   └── sst_and_seaice/      # SST & sea-ice boundary conditions
-│   │   │   │   │   ├── .../
-│   │   │   │   │   └── index.txt                # Mapping RnBk grids to official grid ID
-│   │   │   │   └── ocean/                       # Ocean grids
-│   │   │   └── misc/                            # Other ICON global input data
-│   │   ├── public/                           # Public data
-│   │   │   └── grids/                        # Public grids from the ICON Grid Server
-│   │   │       ├── dwd/                      # DWD grids
-│   │   │       └── mpim/                     # MPI-M grids
-│   │   └── regional/                         # ICON regional model input
-│   └── misc/                                 # Non-ICON input (placeholder for future)
+│   │   │   └── grids/
+│   │   │       ├── atmo/
+│   │   │       │   ├── R02B05_0019/         # One folder per atmosphere grid
+│   │   │       │   │   ├── icon_grid_0019_R02B05_G.nc
+│   │   │       │   │   ├── aerosol_kinne/       # Aerosol climatologies
+│   │   │       │   │   │   └── r0100/           # One subfolder per data revision
+│   │   │       │   │   ├── external_parameter/  # Surface and land-sea mask data
+│   │   │       │   │   ├── initial_conditions/  # Initial state of the atmosphere
+│   │   │       │   │   ├── ozone/               # Ozone datasets
+│   │   │       │   │   └── sst_and_seaice/      # SST and sea-ice boundary conditions
+│   │   │       │   ├── 0033-0016/           # Atmosphere grid 0033 with ocean land-sea mask 0016
+│   │   │       │   │   ├── hd/              # Hydrological discharge
+│   │   │       │   │   │   └── r0002/
+│   │   │       │   │   └── land/            # JSBACH land surface
+│   │   │       │   │       └── rcscs/
+│   │   │       │   ├── .../
+│   │   │       │   └── index.txt            # Mapping RnBk grids to official grid ID
+│   │   │       └── ocean/
+│   │   │           ├── R02B10_0059/         # One folder per ocean grid
+│   │   │           │   ├── icon_grid_0059_R02B10_O.nc
+│   │   │           │   └── ocean/
+│   │   │           │       ├── hamocc/              # HAMOCC forcing (dust, nitrogen deposition)
+│   │   │           │       ├── initial_conditions/  # Initial state of the ocean
+│   │   │           │       └── restart/             # Ocean restarts used as initial state
+│   │   │           └── .../
+│   │   ├── public/                          # Public data
+│   │   │   └── grids/                       # Public grids from the ICON Grid Server
+│   │   │       ├── dwd/                     # DWD grids
+│   │   │       └── mpim/                    # MPI-M grids
+│   │   └── rcm/                             # ICON-CLM regional input
+│   │       ├── independent/                 # Input independent of the domain
+│   │       ├── europe011/                   # EURO-CORDEX 0.11° domain
+│   │       └── .../
+│   ├── misc/                                # Non-ICON input
+│   │   └── OMIP/                            # Ocean Model Intercomparison Project forcing
+│   └── muphys/                              # Input and reference output for muphys
 └── reference/                                # Reference datasets
     ├── observations/                         # Ground-based or in-situ observations
     │   └── eObs/                             # E-OBS daily gridded meteorological data for Europe
@@ -90,6 +90,38 @@ On Säntis, all ICON input and reference data is collected in the project `cws01
     ├── satellite/                            # Satellite observations for validation
     └── model_comparisons/                    # Reference data from other models
 ```
+
+### Adding Data
+
+The pool is shared by all users of `cws01`. To keep it usable for everyone, please follow
+these rules when adding data:
+
+- **One folder per grid.** Data on a single grid go into the folder of that grid,
+  `atmo/RnnBkk_<grid ID>/` or `ocean/RnnBkk_<grid ID>/`. Data that depend on an atmosphere
+  grid and an ocean land-sea mask, such as hydrological discharge and land surface data of
+  coupled runs, go into `atmo/<atmosphere ID>-<ocean ID>/`.
+- **One subfolder per revision.** Files copied from the DKRZ pool on Levante keep the
+  revision of that pool (e.g. `r0100`). Data generated on Säntis go into `rcscs/`.
+- **Document the data.** Add a `README` to each new folder with the source, the creation
+  date, the scripts used and a contact person, as described in the
+  [data handling recommendations](../best_practices/data_handling/recommendations.md).
+- **Keep folders group-writable, files read-only.** Other members must be able to add data
+  next to yours, but must not be able to change your files. After adding data, run:
+
+    ```shell
+    find /capstor/store/cscs/userlab/cws01/input -type d -user "$USER" ! -perm -g=w -exec chmod g+w {} +
+    ```
+
+- **Stripe large files.** Files of several GB are read faster when they are spread over
+  multiple storage targets. Set a progressive layout on a new folder before copying data
+  into it:
+
+    ```shell
+    lfs setstripe -E 4M -c 1 -S 1M -E 64M -c 4 -S 1M -E -1 -c 32 -S 4M <folder>
+    ```
+
+- **Do not modify or delete other people's files.** Contact the owner or the maintainer
+  listed above instead.
 
 ## Input data pools
 
