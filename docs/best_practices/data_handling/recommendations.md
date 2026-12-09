@@ -451,7 +451,7 @@ If a file naming scheme is employed, it should be descriptive and
 consistent. Encode attributes of a file as alphanumeric strings
 separated by underscores ( \_ ). See for instance the file naming
 convention defined for
-[CMIP7 :material-open-in-new:](https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Global_Attributes/#2-filenames){:target="_blank"}.
+[CMIP7 :material-open-in-new:](https://wcrp-cmip.github.io/cmip7-guidance/latest/CMIP7/Global_Attributes/#2-filenames){:target="_blank"}.
 
 If mapping your content to such a convention and directory-structure
 becomes too complex, you should consider to employ a proper database. In
