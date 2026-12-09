@@ -9,6 +9,8 @@ There are different types of data sets available for ICON:
 ## Santis
 
 On Säntis, all ICON input and reference data is collected in the project `cws01`.
+All data in `cws01` is readable for every user on Säntis. Only members of the `cws01`
+group can add data.
 
 ```shell
 /capstor/store/cscs/userlab/cws01/
@@ -114,11 +116,13 @@ these rules when adding data:
 - **Document the data.** Add a `README` to each new folder with the source, the creation
   date, the scripts used and a contact person, as described in the
   [data handling recommendations](../best_practices/data_handling/recommendations.md).
-- **Keep folders group-writable, files read-only.** Other members must be able to add data
-  next to yours, but must not be able to change your files. After adding data, run:
+- **Make your data readable for everyone.** New files and folders in `cws01` are not
+  readable for other users by default. Other members must also be able to add data next
+  to yours, but must not be able to change your files. After adding data, run:
 
     ```shell
-    find /capstor/store/cscs/userlab/cws01/input -type d -user "$USER" ! -perm -g=w -exec chmod g+w {} +
+    find /capstor/store/cscs/userlab/cws01 -user "$USER" -type d -exec chmod g+w,o+rx {} +
+    find /capstor/store/cscs/userlab/cws01 -user "$USER" -type f -exec chmod o+r {} +
     ```
 
 - **Stripe large files.** Files of several GB are read faster when they are spread over
