@@ -17,7 +17,7 @@ C2SM community at ETH Zurich, since Empa, Eawag, MeteoSwiss and WSL have
 their own guidelines. We aim to complement the
 [Guidelines for Research Data Management at ETH Zurich :material-open-in-new:](https://ethz.ch/content/dam/ethz/main/eth-zurich/organisation/rechtssammlung/414.2en.pdf){:target="_blank"}
 with more specific recommendations for climate scientists, from
-Master's students to senior scientists, on how to organise, manage,
+Master's students to senior scientists, on how to organize, manage,
 and document their research data, and where and how to store these data
 at suitable repositories. The recommendations focus on large data sets
 typically produced from weather and climate models, but are applicable
@@ -81,7 +81,7 @@ describe the research data used for a specific project or a publication.
 ### 2.1 Primary data
 
 Strictly speaking, primary data is digital data that is the direct
-result of simulations or measurements, hence the original unanalysed
+result of simulations or measurements, hence the original unanalyzed
 data collected from experiments or other sources. In practice however, a
 modified form of that data, e.g. through averaging or the discarding of
 irrelevant data, is frequently considered primary data. As a rule of
@@ -98,7 +98,7 @@ field, defines what exactly to archive as primary data.
 #### 2.1.1 Raw data
 
 Raw data can be defined as data that has not been processed,
-transformed, or analysed since its initial collection from a physical
+transformed, or analyzed since its initial collection from a physical
 source. Under ETH Zurich guidelines, raw data represents the absolute
 starting point of the empirical data lifecycle. It is the direct output
 from observational platforms, sensors, or field instruments before any
@@ -127,7 +127,7 @@ tape-based long-term storage (see [Section 6](#6-archiving-data)).
 
 #### 2.1.2 Original simulation output
 
-While often categorised broadly as primary data, original simulation
+While often categorized broadly as primary data, original simulation
 output must be distinguished from observational raw data. It refers to
 the immediate, un-postprocessed digital files generated directly by a
 numerical weather prediction (NWP) or climate model run. This data is in
@@ -176,7 +176,7 @@ which scripts or version of code were used to process the data.
 
 ### 2.3 Curated data
 
-Curated data is organised, cleaned, enriched, and documented to make it
+Curated data is organized, cleaned, enriched, and documented to make it
 highly accurate, accessible, and ready for use. Unlike raw data, which
 can be chaotic and fragmented, curated data is actively managed
 throughout its lifecycle to ensure long-term value and trustworthiness.
@@ -206,7 +206,7 @@ file that describes the package at the highest level. The README file
   package and thus can be used to look up the purpose and description of
   each element of the project.
 
-- describes the project structure, that is the organisation in a
+- describes the project structure, that is the organization in a
   [folder-hierarchy :material-open-in-new:](https://opendata.eawag.ch/docs/research-data-management/archiving-guide.html#folder-structure-and-file-archives){:target="_blank"}
   (if there is one) and the [file-naming :material-open-in-new:](https://opendata.eawag.ch/docs/research-data-management/archiving-guide.html#file-naming){:target="_blank"}
   convention used, if applicable.
@@ -234,7 +234,7 @@ the project website, etc.
 
 !!! example "Ancillary information examples"
     Written report or presentation, paper, thesis. The report is created
-    based on the processed data (Word, LaTeX, Powerpoint, visualisation
+    based on the processed data (Word, LaTeX, Powerpoint, visualization
     software).
 
 ### 2.5 Third-party data
@@ -256,10 +256,10 @@ different forms. Software can be available in source code or as
 proprietary software. For reproducibility purposes, it is crucial to
 know which version of software was used to create or process a dataset.
 Reproducibility means the ability to consistently achieve the exact same
-output, results, or behaviour when running the same software on the same
-input data. Please check licences of all software used so it does not
+output, results, or behavior when running the same software on the same
+input data. Please check licenses of all software used so it does not
 interfere with scripts or other code produced by you (see [Section 5.3](#53-licensing-of-software-and-data)
-for more information about licences).
+for more information about licenses).
 
 ### 3.1 Source code
 
@@ -269,10 +269,10 @@ to post-process data. You should include in your data package any code
 along with relevant information about dependencies, the platform it runs
 on, required interpreters, compilers, libraries, and the versions used.
 Take care to provide a reasonable degree of user documentation for your
-software ([Section 4](#4-organising-and-documenting-data)) and how you have used external software like modelling
+software ([Section 4](#4-organizing-and-documenting-data)) and how you have used external software like modeling
 code. Source code should always be managed in a version control system,
 even if you work by yourself and choose an appropriate open source
-software licence (cf. [Section 5.3](#53-licensing-of-software-and-data)) from the beginning.
+software license (cf. [Section 5.3](#53-licensing-of-software-and-data)) from the beginning.
 
 #### 3.1.1 Version control systems
 
@@ -294,7 +294,7 @@ workflows, [see here](../coding/index.md#version-control-with-git).
 C2SM offers regular technical training on Git, including the introductory
  course “Git for Beginners” and the advanced course “Git: Beyond the Basics”.
 Git does not continuously sync like other tools (polybox, dropbox) but you
-need to actively synchronise
+need to actively synchronize
 local and remote versions. Git is a versioning system for code not data
 (do not upload large data volumes). Note that these platforms do not
 qualify as "archives" and might disappear tomorrow. Instead, create a
@@ -307,8 +307,8 @@ copyright (cf. [Section 3.2](#32-third-party-code)).
 A container is a standard unit of software that packages up code and all
 its dependencies so the application runs quickly and reliably from one
 computing environment to another. Atmosphere and ocean models are
-characterised by complex dependencies, external configurations, and
-performance requirements. Containerising such software stacks helps to
+characterized by complex dependencies, external configurations, and
+performance requirements. Containerizing such software stacks helps to
 provide a consistent environment to ensure security, portability, and
 performance. For reproducibility we recommend to build containers with
 your software.
@@ -326,7 +326,7 @@ included in the data package. Instead you should refer to exactly the
 version used, which is available from a reliable, well-established
 repository committed to long-term preservation. For open-source
 third-party code, make sure that all dependencies (including versions)
-are provided explicitly and containerised with your source code.
+are provided explicitly and containerized with your source code.
 
 ### 3.3 Proprietary software
 
@@ -335,12 +335,12 @@ third-party software, libraries, languages, or tool-chains. Aim at using
 open source software for scientific work, since proprietary tools
 diminish the reproducibility and long-term value of your research.
 
-## 4. Organising and Documenting Data
+## 4. Organizing and Documenting Data
 
 Throughout your work, keep your research data continuously and
-reasonably organised, best from the start. If you come back after three
+reasonably organized, best from the start. If you come back after three
 weeks of holidays and you only need to read your own documentation to
-know what is where and what it means, you are OK. If you organise your
+know what is where and what it means, you are OK. If you organize your
 data in a directory hierarchy and/or
 employ a file naming convention, put some effort into documenting these
 structures from the start. Liberally re-factor as your work develops and
@@ -351,13 +351,13 @@ these conventions and structures do not match anymore.
 You will need to think about where to save and/or archive (i) the
 primary data; (ii) the derived data; (iii) the reports, presentations
 and figures. In addition, also consider where to save the tools to do
-(iv) the processing and (v) the visualisation. It is highly recommended
+(iv) the processing and (v) the visualization. It is highly recommended
 to store (i) to (v) in different directories to avoid a chaotic set of
 data, programs, and documents in the same directory. They also typically
 require different archiving strategies.
 
 Any project consists of different steps: data acquisition; data
-processing; visualisation; reporting. Of course, the steps can also run
+processing; visualization; reporting. Of course, the steps can also run
 in parallel. These different steps should also be reflected in a
 corresponding directory structure. First of all, it is highly
 recommended to create a project directory. This project folder should
@@ -367,7 +367,7 @@ the programs needed for the project are very specific to this project.
 Hence, place them under `project_name/code`. Similarly, data specific
 to a project should be placed under `project_name/data`.
 
-Frequently, research data is organised in a hierarchical folder
+Frequently, research data is organized in a hierarchical folder
 structure, for example:
 
 ```text
@@ -451,7 +451,7 @@ If a file naming scheme is employed, it should be descriptive and
 consistent. Encode attributes of a file as alphanumeric strings
 separated by underscores ( \_ ). See for instance the file naming
 convention defined for
-[CMIP7 :material-open-in-new:](https://wcrp-cmip.github.io/cmip7-guidance/docs/CMIP7/Global_Attributes/#2-filenames){:target="_blank"}.
+[CMIP7 :material-open-in-new:](https://wcrp-cmip.github.io/cmip7-guidance/latest/CMIP7/Global_Attributes/#2-filenames){:target="_blank"}.
 
 If mapping your content to such a convention and directory-structure
 becomes too complex, you should consider to employ a proper database. In
@@ -528,7 +528,7 @@ Minimal examples from <https://data.iac.ethz.ch/atmos/> contain:
 
 ### 4.4 A list of best-practice recommendations
 
-All the data organising aspects discussed are obvious when you read
+All the data organizing aspects discussed are obvious when you read
 about them in such a guideline. But during daily work, you will still
 find yourself neglecting some of the very basic aspects, be it
 because you have to fulfil a nearby deadline, you just want to solve
@@ -560,7 +560,7 @@ practices, and try to remember them when you are in a hurry:
 - Your figures should be easily reproduced at any time by running
   scripts. Avoid "manual" data manipulations
 
-- Try to organise your programs in different directories. Create at
+- Try to organize your programs in different directories. Create at
   least one directory per project
 
 - You should always know which is your latest version of your code and
@@ -606,7 +606,7 @@ document management is applied. Some common pitfalls are:
   handled with a versioning system (Git), whereas this is typically not
   needed for reports and presentations
 
-Avoiding these pitfalls asks for some strategies in organisation. But it
+Avoiding these pitfalls asks for some strategies in organization. But it
 is important to be aware of and actively force yourself to avoid them.
 Therefore, do not write your programs in a hurry. Instead, take time to
 think about structure and documentation, avoid placing everything in the
@@ -624,7 +624,7 @@ workflow (from creation to archiving) and the planned measures to make
 this data available to other researchers. Data availability, in this
 context, is to be understood in a very broad meaning, comprising not
 only the fact that the data should be downloadable, but also the way the
-data is organised, formatted and annotated with sufficient and
+data is organized, formatted and annotated with sufficient and
 informative metadata. In the same spirit, many journals request that the
 data package is deposited in a data repository with URL(s) properly
 referenced in the text.
@@ -633,19 +633,19 @@ The underlying goals for such requests stem from the necessity to
 properly identify research data in order to be able to share, reproduce
 and reuse it.
 
-These data policy regulations have been formalised under the
+These data policy regulations have been formalized under the
 [FAIR :material-open-in-new:](https://www.go-fair.org/fair-principles/){:target="_blank"}
-which are widely recognised. For detailed explanations of these
+which are widely recognized. For detailed explanations of these
 principles, it is strongly advised to read [SNSF's document on FAIR principles :material-open-in-new:](http://www.snf.ch/SiteCollectionDocuments/FAIR_principles_translation_SNSF_logo.pdf){:target="_blank"}
-Generally speaking, it is very valuable to familiarise with the SNSF
+Generally speaking, it is very valuable to familiarize with the SNSF
 policy in terms of [open research data :material-open-in-new:](https://www.snf.ch/en/dMILj9t4LNk8NwyR/topic/open-research-data){:target="_blank"}.
 
 ### 5.1 Documentation for reproducibility
 
 A publication consists of many parts: primary and derived data,
-programs, visualisation scripts, reports and figures. The goal must be
+programs, visualization scripts, reports and figures. The goal must be
 that all results presented in a publication are reproducible with a
-reasonable effort. To this aim you should organise your publication data
+reasonable effort. To this aim you should organize your publication data
 in a data package. In its simplest form this is a self-contained
 directory where all data is saved; at least the data package must
 clearly point to all resources needed to reproduce the results.
@@ -679,9 +679,9 @@ policy:
 - it must offer globally unique and persistent identifiers (e.g. a DOI)
 
 - it allows to define intrinsic (aka general, basic) and user-defined
-  (advanced, specialised) metadata
+  (advanced, specialized) metadata
 
-- it allows to set a licence for the data
+- it allows to set a license for the data
 
 - metadata are always publicly available, even if the data itself is not
 
@@ -725,10 +725,10 @@ created in fixed form (from the moment it is written i.e., coded) and
 such protection cannot be waived neither in the EU nor in Switzerland.
 Therefore, a person receiving or downloading program code is in
 principle not allowed to use such program code without an explicit
-permission (the licence).
+permission (the license).
 
 Thus, one of the things that a software developer shall always do is to
-apply an appropriate licence to their software when the software is
+apply an appropriate license to their software when the software is
 distributed to someone or placed on an internet page.
 
 According to the copyright, the author of the program code is the
@@ -739,24 +739,24 @@ code belongs to ETH Zurich, and such program code is considered property
 of ETH Zurich.
 
 ETH Zurich has since long implemented a policy for licensing of program
-code under an open source licence (OSL) and generally supports such
+code under an open source license (OSL) and generally supports such
 licensing. For the policy please visit the
 [Open Source Software page of ETH :material-open-in-new:](https://transfer.ethz.ch/researchers/oss/policies.html){:target="_blank"}
 or contact [ETH transfer :material-open-in-new:](https://transfer.ethz.ch/){:target="_blank"}.
 Please carefully review such policy and verify if you are allowed to
-licence a program code under an open source licence prior following our
+license a program code under an open source license prior following our
 recommendations below.
 
-NOTE: Keep in mind that enforcement of a licence is another issue.
+NOTE: Keep in mind that enforcement of a license is another issue.
 
 #### 5.3.2 Policy at ETH Zurich
 
-ETH supports the use of Open Source licences supported by the
+ETH supports the use of Open Source licenses supported by the
 [Open Source Initiative (OSI) :material-open-in-new:](https://opensource.org/licenses){:target="_blank"}.
 ETH requires researchers to register all OSS developed at the university
 with the
 [ETH Data Archive :material-open-in-new:](https://transfer.ethz.ch/researchers/oss.html){:target="_blank"} and release them
-using standardised, OSI-approved licences (MIT, Apache2.0, GNU GPL). All
+using standardized, OSI-approved licenses (MIT, Apache2.0, GNU GPL). All
 underlying digital assets, including code and data, must follow the
 [FAIR Principles :material-open-in-new:](https://ethz.ch/en/research/open-science/fairdata.html){:target="_blank"} to
 ensure they are Findable, Accessible, Interoperable, and Reusable.
@@ -764,13 +764,13 @@ Software recorded in the ETH Research Collection with the publication
 type "Software" must be registered prior to publication. The
 [Business Creation Regulation :material-open-in-new:](https://transfer.ethz.ch/researchers/oss/oss-for-commercialization.html){:target="_blank"}
 outlines how research groups can establish ETH spin-offs using OSS
-without needing an additional licence for the source code. More
+without needing an additional license for the source code. More
 information can be found
 [under this link :material-open-in-new:](https://unlimited.ethz.ch/plugins/viewsource/viewpagesrc.action?pageId=276476357){:target="_blank"}.
 
 When publishing a paper, which includes, e.g., plotting code in the
 supplemental material, this code should be provided with an open source
-licence and prior to publication, needs to be registered at the ETH Data
+license and prior to publication, needs to be registered at the ETH Data
 Archive (and subsequently approved by ETH Transfer). A list of projects
 registered at the ETH Data Archive can be found at
 [this
@@ -779,113 +779,113 @@ Also, when sharing the software on download portals read the
 [ETH
 guideline​s :material-open-in-new:](https://transfer.ethz.ch/researchers/licensing-software/apps-download-portals.html){:target="_blank"}.
 
-#### 5.3.3 How to add a licence to your datasets
+#### 5.3.3 How to add a license to your datasets
 
 The easiest way of licensing data is done when making the data available
 on a data repository (cf. [Section 5.2](#52-data-repositories)): as mentioned above, in order to
 fulfil FAIR criteria, the chosen data repository should offer licensing
 services. When creating a new entry in your selected repository, the
-form will contain a specific menu to define the chosen licence.
+form will contain a specific menu to define the chosen license.
 
-#### 5.3.4 Recommended data licences
+#### 5.3.4 Recommended data licenses
 
-The above information mainly pertains to licences for software. When it
+The above information mainly pertains to licenses for software. When it
 comes to other forms of data (e.g. tabulated data or databases,
 presentations, images, videos, etc.), there are other families of
-licences which are more adapted, widely used, and accepted. The most
-important and widely used licences are the [Creative Commons (CC) :material-open-in-new:](https://creativecommons.org/){:target="_blank"}.
+licenses which are more adapted, widely used, and accepted. The most
+important and widely used licenses are the [Creative Commons (CC) :material-open-in-new:](https://creativecommons.org/){:target="_blank"}.
 
-Creative Commons licensing offers a kind-of **mix your licence**
-based on your specific needs. It provides a baseline licence and the
+Creative Commons licensing offers a kind-of **mix your license**
+based on your specific needs. It provides a baseline license and the
 possibility to allow or restrict some additional features. For example,
 CC-0 can be used to be fully compatible with any Open Research Data
 (ORD) regulations but it does not require attribution. If authors wish
-to be attributed for their work, they can use the licence
+to be attributed for their work, they can use the license
 [CC BY :material-open-in-new:](https://creativecommons.org/licenses/by/4.0/){:target="_blank"}
 Now if in addition to attribution the user also wants any potential
 derivative work to be licensed under identical or compatible terms,
-they can use the licence
+they can use the license
 [CC BY-SA :material-open-in-new:](https://creativecommons.org/licenses/by-sa/4.0/){:target="_blank"}
 ('SA' stands for Share-Alike), however, because it restricts further
 usage, users need to be aware that
 CC BY-SA
-is not considered as a fully open licence by opendata.swiss.
+is not considered as a fully open license by opendata.swiss.
 
-A complete list of possibilities that can be combined in a CC licence
+A complete list of possibilities that can be combined in a CC license
 can be found at the [creative commons :material-open-in-new:](https://creativecommons.org/licenses/){:target="_blank"} page.
 Note, however, that the non-commercial (NC) and the no-derivative (ND)
-licence conditions are generally considered non-open licences. In
-particular, we strongly recommend against using the ND licence
+license conditions are generally considered non-open licenses. In
+particular, we strongly recommend against using the ND license
 condition, as it violates the interoperability as defined by the [FAIR
 principle :material-open-in-new:](https://www.go-fair.org/fair-principles/){:target="_blank"}.
 
-Creative Commons licence also offers an
+Creative Commons license also offers an
 [interface :material-open-in-new:](https://creativecommons.org/choose/){:target="_blank"}
-which helps the user to select the correct combination of licence
-features. CC-0 and CC-BY are always safe choices as open licences.
+which helps the user to select the correct combination of license
+features. CC-0 and CC-BY are always safe choices as open licenses.
 
 Additional resources:
 
-- [Choosing a licence :material-open-in-new:](https://choosealicense.com/){:target="_blank"}
+- [Choosing a license :material-open-in-new:](https://choosealicense.com/){:target="_blank"}
 
-- [How to licence research data :material-open-in-new:](http://www.dcc.ac.uk/resources/how-guides/license-research-data){:target="_blank"}
+- [How to license research data :material-open-in-new:](http://www.dcc.ac.uk/resources/how-guides/license-research-data){:target="_blank"}
 
-- [Why avoid non-commercial licences? :material-open-in-new:](https://freedomdefined.org/Licenses/NC){:target="_blank"}
+- [Why avoid non-commercial licenses? :material-open-in-new:](https://freedomdefined.org/Licenses/NC){:target="_blank"}
 
 - [Creative Commons and Open Science :material-open-in-new:](http://doi.org/10.5281/zenodo.840651){:target="_blank"}
 
-#### 5.3.5 Recommended OSLs for software licences
+#### 5.3.5 Recommended OSLs for software licenses
 
 There are many OSLs out there. It is highly recommended to use one of
 the common OSLs since this means that users are familiar with the rights
-and obligations coming with such a licence.
+and obligations coming with such a license.
 
 We recommend to use:
 
-- The [MIT licence :material-open-in-new:](https://opensource.org/licenses/MIT){:target="_blank"} if you want a very
-  permissive open source licence
+- The [MIT license :material-open-in-new:](https://opensource.org/licenses/MIT){:target="_blank"} if you want a very
+  permissive open source license
 
-- The [Apache licence :material-open-in-new:](https://www.apache.org/licenses/LICENSE-2.0){:target="_blank"} if you want
-  permissive free and open source licence
+- The [Apache license :material-open-in-new:](https://www.apache.org/licenses/LICENSE-2.0){:target="_blank"} if you want
+  permissive free and open source license
 
-- The [BSD 3-Clause licence :material-open-in-new:](https://opensource.org/license/bsd-3-clause){:target="_blank"} if
-  you want a very permissive open source licence that prohibits using copyright-holder or contributor names to endorse
+- The [BSD 3-Clause license :material-open-in-new:](https://opensource.org/license/bsd-3-clause){:target="_blank"} if
+  you want a very permissive open source license that prohibits using copyright-holder or contributor names to endorse
   or promote derived products without specific prior written permission.
 
-- The [GNU GPL licence :material-open-in-new:](https://opensource.org/licenses/gpl-license){:target="_blank"} if
-  you want a more restrictive open source licence.
+- The [GNU GPL license :material-open-in-new:](https://opensource.org/licenses/gpl-license){:target="_blank"} if
+  you want a more restrictive open source license.
 
 Always keep in mind that **NOT** all OSLs are made the same!
 
 Some of them are more permissive than others (with respect to the
-freedom given to the user). Two examples of more permissive licences are
-the BSD 2-Clause and the MIT licence, respectively. On the other hand, there
-are more restrictive open source licences like the
-[GNU General Public licence :material-open-in-new:](https://opensource.org/licenses/gpl-license){:target="_blank"}. If
+freedom given to the user). Two examples of more permissive licenses are
+the BSD 2-Clause and the MIT license, respectively. On the other hand, there
+are more restrictive open source licenses like the
+[GNU General Public license :material-open-in-new:](https://opensource.org/licenses/gpl-license){:target="_blank"}. If
 you like how the GPL requires users to share their modifications of your
 library, but want to give users more flexibility in licensing their
 applications, then the
-[GNU Lesser General Public licence :material-open-in-new:](https://opensource.org/license/lgpl-3-0){:target="_blank"}
+[GNU Lesser General Public license :material-open-in-new:](https://opensource.org/license/lgpl-3-0){:target="_blank"}
 might
 suit you.
 
 Additional resources:
 
-- A complete list of [open source licences approved by OSI :material-open-in-new:](https://opensource.org/licenses){:target="_blank"}
+- A complete list of [open source licenses approved by OSI :material-open-in-new:](https://opensource.org/licenses){:target="_blank"}
 
-- Another [licence list :material-open-in-new:](https://opensource.org/licenses/category){:target="_blank"} nicely
+- Another [license list :material-open-in-new:](https://opensource.org/licenses/category){:target="_blank"} nicely
   separated by categories
 
-- Another [very helpful guide :material-open-in-new:](https://choosealicense.com/){:target="_blank"} on choosing your licence
+- Another [very helpful guide :material-open-in-new:](https://choosealicense.com/){:target="_blank"} on choosing your license
 
-#### 5.3.6 How to add a licence to your software
+#### 5.3.6 How to add a license to your software
 
-In order to add a licence to your work, two different actions are
+In order to add a license to your work, two different actions are
 required:
 
-1. to add a proper licence text in your package;
+1. to add a proper license text in your package;
 
-2. to add a reference to the copyright information and the licence in
+2. to add a reference to the copyright information and the license in
     the header of every source file of your package.
 
 For action 1., there is an automatic and a manual way to do it.
@@ -896,24 +896,24 @@ where your repository is shown, there is a button to 'Add a license'.
 Choose the one you want. This will add the proper text in your
 repository, including the modification with your name as author. However, make
 sure to review this and replace your name in the copyright
-ownership by 'ETH Zurich'. Save the file. This will commit the licence
+ownership by 'ETH Zurich'. Save the file. This will commit the license
 text into your software package.
 
 If, for some reason, the above 'automatic' method does not apply, you
-can add a licence manually: create a file called "Licence.txt" or
-"Licence.md" that contains the licence in the top-level directory.
+can add a license manually: create a file called "License.txt" or
+"License.md" that contains the license in the top-level directory.
 
 Concerning action 2. (specific header in every source file): the header
 should contain two elements:
 
 - the copyright information (`Copyright <YEAR> ETH Zurich`)
 
-- a licence-specific short text. Each licence may specify how this text
-  (also called 'licence notice') should be set. One can find this
-  information in the corresponding licence notice listed at the
+- a license-specific short text. Each license may specify how this text
+  (also called 'license notice') should be set. One can find this
+  information in the corresponding license notice listed at the
   [Software Package Data Exchange (SPDX) :material-open-in-new:](https://spdx.org/licenses/){:target="_blank"} website.
-  Alternatively to this licence short text, it is equivalent to replace
-  this by a one-line statement containing the SPDX-standardised
+  Alternatively to this license short text, it is equivalent to replace
+  this by a one-line statement containing the SPDX-standardized
   identifier in the following way:
 
 ```text
@@ -931,8 +931,8 @@ facilities provide a solution for long term storage (LTS) and archiving
 of valuable data. Long-term archiving on tapes is recommended for data
 that is not meant to either evolve or request frequent read access
 anymore. Before you archive, please make sure your data is properly
-organised, documented and cleaned up from any unnecessary components
-(cf. [Section 4](#4-organising-and-documenting-data)). The following general recommendations are valid for the
+organized, documented and cleaned up from any unnecessary components
+(cf. [Section 4](#4-organizing-and-documenting-data)). The following general recommendations are valid for the
 tape archive at ETH and the one at CSCS:
 
 - Add a README.txt file that contains a description, a contact person,
@@ -976,20 +976,20 @@ TB. Guidelines to the users and data managers are provided at the
 
 ### 6.2 Tape archiving at CSCS
 
-Tape storage at CSCS is offered to projects or organisations that have
+Tape storage at CSCS is offered to projects or organizations that have
 been granted a specific quota for that. This is the case for C2SM who
-regularly organises data storage for a group of their members at D-USYS.
+regularly organizes data storage for a group of their members at D-USYS.
 Please keep in mind that this is not a free service, therefore make an
 informed use of it by checking back with your professor/head of group
 and/or contacting C2SM about it. More information and technical details
 can be found at [CSCS longterm storage :material-open-in-new:](https://docs.cscs.ch/storage/longterm/){:target="_blank"}
 or contact [CSCS service desk :material-open-in-new:](https://jira.cscs.ch/plugins/servlet/desk?customize=true){:target="_blank"}.
 
-## Acknowledgements
+## Acknowledgments
 
 An earlier version of these guidelines was based on the
 [EAWAG data management guide :material-open-in-new:](https://opendata.eawag.ch/docs/research-data-management/archiving-guide.html){:target="_blank"}
 published by Harald von Waldow. An earlier version of the section on
-software and data licences has been developed by T. Chadha (former C2SM
+software and data licenses has been developed by T. Chadha (former C2SM
 Scientific Visualization) and counterchecked by ETH Transfer. These
 guidelines were written by humans and enhanced using AI.

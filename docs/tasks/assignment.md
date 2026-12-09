@@ -8,7 +8,7 @@ The Core Team accepts tasks from the working groups, each following a specific p
 
 ## Requirements for Tasks
 
-Tasks are one-​time assignments that typically involve the development of a new model feature, acceleration/optimisation
+Tasks are one-​time assignments that typically involve the development of a new model feature, acceleration/optimization
 of a model feature, or other technical improvements to a model. Tasks are proposed by one or more C2SM members and are
 approved by the C2SM Working Groups (WGs). In case of tasks from C2SM Member Groups, priority will be given to tasks
 with greater benefit to multiple C2SM groups. Tasks must be related to our supported [tools](../tools/index.md) and
@@ -112,7 +112,7 @@ several C2SM groups.
 ### Third-Party Projects with Benefits to the PI Only
 
 A member may also propose a task/tasks to be funded from their project, but where the benefit is limited to their group.
-These proposals will be realised if C2SM capacity is available. However, they will have a lower priority than projects
+These proposals will be realized if C2SM capacity is available. However, they will have a lower priority than projects
 with a greater benefit to the community.
 
 ### Current third-party projects
@@ -122,7 +122,7 @@ with a greater benefit to the community.
 ### Task Portfolio
 
 The core team's contributions consist largely of technical model development and support tasks. Individual tasks may
-also include setting up and maintaining a project website, or organising individual workshops or seminar series.
+also include setting up and maintaining a project website, or organizing individual workshops or seminar series.
 
 ### Procedure for Proposing Participation in a Third-Party Project
 
