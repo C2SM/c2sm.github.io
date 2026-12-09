@@ -118,11 +118,13 @@ these rules when adding data:
   [data handling recommendations](../best_practices/data_handling/recommendations.md).
 - **Make your data readable for everyone.** New files and folders in `cws01` are not
   readable for other users by default. Other members must also be able to add data next
-  to yours, but must not be able to change your files. After adding data, run:
+  to yours, but must not be able to change your files. After adding data, run the
+  following for the folder you added (`X` keeps executables runnable, symbolic links are
+  skipped):
 
     ```shell
-    find /capstor/store/cscs/userlab/cws01 -user "$USER" -type d -exec chmod g+w,o+rx {} +
-    find /capstor/store/cscs/userlab/cws01 -user "$USER" -type f -exec chmod o+r {} +
+    find <folder> -user "$USER" ! -type l -exec chmod o+rX {} +
+    find <folder> -user "$USER" -type d -exec chmod g+w {} +
     ```
 
 - **Stripe large files.** Files of several GB are read faster when they are spread over
