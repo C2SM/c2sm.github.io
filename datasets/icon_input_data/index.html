@@ -5660,6 +5660,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#adding-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding Data
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -6293,6 +6304,17 @@
   
 </li>
         
+          <li class="md-nav__item">
+  <a href="#adding-data" class="md-nav__link">
+    <span class="md-ellipsis">
+      
+        Adding Data
+      
+    </span>
+  </a>
+  
+</li>
+        
       </ul>
     </nav>
   
@@ -6359,83 +6381,129 @@
 <li>Reference data (observations, reanalysis, satellite, other models)</li>
 </ul>
 <h2 id="santis">Santis<a class="headerlink" href="#santis" title="Permanent link">&para;</a></h2>
-<p>On Säntis, all ICON input and reference data is collected in the project <code>cws01</code>.</p>
+<p>On Säntis, all ICON input and reference data is collected in the project <code>cws01</code>.
+All data in <code>cws01</code> is readable for every user on Säntis. Only members of the <code>cws01</code>
+group can add data.</p>
 <div class="highlight"><pre><span></span><code>/capstor/store/cscs/userlab/cws01/
 </code></pre></div>
 <h3 id="directory-tree">Directory Tree<a class="headerlink" href="#directory-tree" title="Permanent link">&para;</a></h3>
 <div class="admonition warning">
 <p class="admonition-title">Work in Progress</p>
-<p>The directory tree below is a rough outline of the planned structure. It is subject
-to change and non-exhaustive. If you find data that is in the wrong place, or if you
+<p>The directory tree below outlines the current structure. It is subject to change
+and non-exhaustive. If you find data that is in the wrong place, or if you
 want to have your data added to the project, please contact
 <a href="https://c2sm.ethz.ch/the-center/people/person-detail.html?persid=286091" target="_blank">Michael Jähn <span class="twemoji"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14 3v2h3.59l-9.83 9.83 1.41 1.41L19 6.41V10h2V3m-2 16H5V5h7V3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-7h-2z"/></svg></span></a>. </p>
 </div>
 <div class="highlight"><pre><span></span><code>/capstor/store/cscs/userlab/cws01/
 ├── ci/                                      # CI
-│   ├── reference_data/                      # Reference data (hashed)
 │   ├── ci-python-image/                     # Squashfs file for Python environment
+│   ├── python_image_*/                      # Versioned Python environment images
+│   ├── reference_data -&gt; ../pool/data/ICON/buildbot_data/ref/  # Reference data (hashed)
 │   └── testing-input-data/                  # Input data for CI (git lfs repo)
+├── icon-model/                              # Shared ICON builds
+│   ├── python/                              # Python interpreter for the builds
+│   ├── release-*-public/                    # ICON public releases
+│   └── squashfs/                            # ICON builds packed as squashfs images
 ├── input/                                   # All input data
+│   ├── cesm2icon/                           # CESM data for generating ICON boundary conditions
 │   ├── icon/                                # ICON-specific input
-│   │   ├── clm/                             # ICON-CLM input
-│   │   │   ├── independent/                 # Input independent of case/domain
-│   │   │   │   ├── aerosols/                # ICON-CLM aerosol input datasets
-│   │   │   │   ├── gcm/                     # Global climate model boundary data
-│   │   │   │   └── rcm/                     # Regional climate model boundary data
-│   │   │   └── europe11/                    # EURO-CORDEX 0.11° domain-specific input
-│   │   │       ├── aerosols/
-│   │   │       ├── gcm/
-│   │   │       └── rcm/
+│   │   ├── common/                          # Grid-independent input
+│   │   │   ├── aerosol_volcanic_cmip6/      # Volcanic aerosols
+│   │   │   ├── greenhouse_gases/            # Greenhouse gas scenarios, Cariolle ozone
+│   │   │   ├── MACv2_simple_plumes_merged/  # Anthropogenic aerosol plumes
+│   │   │   ├── radiation/                   # RRTMGP gas optics
+│   │   │   └── solar_radiation/             # Solar irradiance
 │   │   ├── global/                          # ICON global model input
-│   │   │   ├── grids/                       # ICON global grids at different resolutions
-│   │   │   │   ├── atmo/
-│   │   │   │   │   ├── 0033-0017/
-│   │   │   │   │   │   ├── hd/
-│   │   │   │   │   │   │   ├── hdpara_r2b8_0033_0016_mc_maxl_v1.nc
-│   │   │   │   │   │   │   ├── hdstart_r2b8_0033_0016_v1.nc
-│   │   │   │   │   │   │   └── r0002/
-│   │   │   │   │   │   │       ├── hdpara_r2b8_0033_0016_mc_maxl_s_v1.nc
-│   │   │   │   │   │   │       ├── hdstart_r2b8_0033_0016_from_restart_ngc4006_20300101.nc
-│   │   │   │   │   │   │       └── hdstart_r2b8_0033_0016_mc_maxl_s_v1_1.nc
-│   │   │   │   │   │   └── land/
-│   │   │   │   │   │       └── rcscs/
-│   │   │   │   │   │           └── *.nc
-│   │   │   │   │   ├── .../
-│   │   │   │   │   ├── R02B04_0013/
-│   │   │   │   │   │   └── icon_grid_0013_R02B04_G.nc
-│   │   │   │   │   ├── R02B05_0019/
-│   │   │   │   │   │   ├── icon_grid_0019_R02B05_G.nc
-│   │   │   │   │   │   ├── aerosol_kinne/       # Aerosol climatologies
-│   │   │   │   │   │   ├── external_parameter/  # Surface and land-sea mask data
-│   │   │   │   │   │   ├── initial_conditions/  # Initial state for atmosphere/ocean
-│   │   │   │   │   │   ├── ozone/               # Ozone datasets
-│   │   │   │   │   │   ├── ozone_old/           # Legacy ozone datasets
-│   │   │   │   │   │   └── sst_and_seaice/      # SST &amp; sea-ice boundary conditions
-│   │   │   │   │   ├── .../
-│   │   │   │   │   └── index.txt                # Mapping RnBk grids to official grid ID
-│   │   │   │   └── ocean/                       # Ocean grids
-│   │   │   └── misc/                            # Other ICON global input data
-│   │   ├── public/                           # Public data
-│   │   │   └── grids/                        # Public grids from the ICON Grid Server
-│   │   │       ├── dwd/                      # DWD grids
-│   │   │       └── mpim/                     # MPI-M grids
-│   │   └── regional/                         # ICON regional model input
-│   └── misc/                                 # Non-ICON input (placeholder for future)
-└── reference/                                # Reference datasets
-    ├── observations/                         # Ground-based or in-situ observations
-    │   └── eObs/                             # E-OBS daily gridded meteorological data for Europe
-    │       ├── eObs28.0/
-    │       ├── eObs29.0/
-    │       ├── eObs30.0/
-    │       └── eObs31.0/
-    ├── reanalysis/                           # Reanalysis datasets (e.g. ERA5)
-    │   ├── ERA5/                             # ERA5 data retrieved from CDS
-    │   └── dkrz/                             # Synced from DKRZ, ready-to-use for SPICE (CLM runs)
-    │       ├── ERA5/                         # ERA5 (updated as soon as new data is available)
-    │       └── ERAInterim/                   # ERAInterim (static)
-    ├── satellite/                            # Satellite observations for validation
-    └── model_comparisons/                    # Reference data from other models
+│   │   │   └── grids/
+│   │   │       ├── atmo/
+│   │   │       │   ├── R02B05_0019/         # One folder per atmosphere grid
+│   │   │       │   │   ├── icon_grid_0019_R02B05_G.nc
+│   │   │       │   │   ├── aerosol_kinne/       # Aerosol climatologies
+│   │   │       │   │   │   └── r0001/           # One subfolder per data revision
+│   │   │       │   │   ├── external_parameter/  # Surface and land-sea mask data
+│   │   │       │   │   ├── initial_conditions/  # Initial state of the atmosphere
+│   │   │       │   │   ├── ozone/               # Ozone datasets
+│   │   │       │   │   ├── ozone_old/           # Legacy ozone datasets
+│   │   │       │   │   └── sst_and_seaice/      # SST and sea-ice boundary conditions
+│   │   │       │   ├── 0033-0016/           # Atmosphere grid 0033 with ocean land-sea mask 0016
+│   │   │       │   │   ├── hd/              # Hydrological discharge
+│   │   │       │   │   │   └── r0002/
+│   │   │       │   │   └── land/            # JSBACH land surface
+│   │   │       │   │       └── rcscs/
+│   │   │       │   ├── .../
+│   │   │       │   └── index.txt            # Mapping RnBk grids to official grid ID
+│   │   │       └── ocean/
+│   │   │           ├── R02B10_0059/         # One folder per ocean grid
+│   │   │           │   ├── icon_grid_0059_R02B10_O.nc
+│   │   │           │   └── ocean/
+│   │   │           │       ├── initial_conditions/  # Initial state of the ocean
+│   │   │           │       └── restart/             # Ocean restarts used as initial state
+│   │   │           └── .../
+│   │   ├── public/                          # Public data
+│   │   │   └── grids/                       # Public grids from the ICON Grid Server
+│   │   │       ├── dwd/                     # DWD grids
+│   │   │       └── mpim/                    # MPI-M grids
+│   │   └── rcm/                             # ICON-CLM regional input
+│   │       ├── independent/                 # Input independent of the domain
+│   │       ├── europe011/                   # EURO-CORDEX 0.11° domain
+│   │       └── .../
+│   ├── misc/                                # Non-ICON input
+│   │   └── OMIP/                            # Ocean Model Intercomparison Project forcing
+│   └── muphys/                              # Input and reference output for muphys
+├── output/                                  # Shared model output
+├── pool/
+│   └── data/                                # Data pool of the ICON buildbot CI
+├── reference/                                # Reference datasets
+│   ├── observations/                         # Ground-based or in-situ observations
+│   │   └── eObs/                             # E-OBS daily gridded meteorological data for Europe
+│   │       ├── eObs28.0/
+│   │       ├── eObs29.0/
+│   │       ├── eObs30.0/
+│   │       └── eObs31.0/
+│   ├── reanalysis/                           # Reanalysis datasets (e.g. ERA5)
+│   │   ├── ERA5/                             # ERA5 data retrieved from CDS
+│   │   └── dkrz/                             # Synced from DKRZ, ready-to-use for SPICE (CLM runs)
+│   │       ├── ERA5/                         # ERA5 (updated as soon as new data is available)
+│   │       └── ERAInterim/                   # ERAInterim (static)
+│   ├── satellite/                            # Satellite observations for validation
+│   └── model_comparisons/                    # Reference data from other models
+└── uenvs/                                    # Software stack images (see README.md)
 </code></pre></div>
+<h3 id="adding-data">Adding Data<a class="headerlink" href="#adding-data" title="Permanent link">&para;</a></h3>
+<p>The pool is shared by all users of <code>cws01</code>. To keep it usable for everyone, please follow
+these rules when adding data:</p>
+<ul>
+<li><strong>One folder per grid.</strong> Data on a single grid go into the folder of that grid,
+  <code>atmo/RnnBkk_&lt;grid ID&gt;/</code> or <code>ocean/RnnBkk_&lt;grid ID&gt;/</code>. Data that depend on an atmosphere
+  grid and an ocean land-sea mask, such as hydrological discharge and land surface data of
+  coupled runs, go into <code>atmo/&lt;atmosphere ID&gt;-&lt;ocean ID&gt;/</code>.</li>
+<li><strong>One subfolder per revision.</strong> Files copied from the DKRZ pool on Levante keep the
+  revision of that pool (e.g. <code>r0100</code>). Data generated on Säntis go into <code>rcscs/</code>.</li>
+<li><strong>Document the data.</strong> Add a <code>README</code> to each new folder with the source, the creation
+  date, the scripts used and a contact person, as described in the
+  <a href="../../best_practices/data_handling/recommendations/">data handling recommendations</a>.</li>
+<li>
+<p><strong>Make your data readable for everyone.</strong> New files and folders in <code>cws01</code> are not
+  readable for other users by default. Other members must also be able to add data next
+  to yours, but must not be able to change your files. After adding data, run the
+  following for the folder you added (<code>X</code> keeps executables runnable, symbolic links are
+  skipped):</p>
+<div class="highlight"><pre><span></span><code>find<span class="w"> </span>&lt;folder&gt;<span class="w"> </span>-user<span class="w"> </span><span class="s2">"</span><span class="nv">$USER</span><span class="s2">"</span><span class="w"> </span>!<span class="w"> </span>-type<span class="w"> </span>l<span class="w"> </span>-exec<span class="w"> </span>chmod<span class="w"> </span>o+rX<span class="w"> </span><span class="o">{}</span><span class="w"> </span>+
+find<span class="w"> </span>&lt;folder&gt;<span class="w"> </span>-user<span class="w"> </span><span class="s2">"</span><span class="nv">$USER</span><span class="s2">"</span><span class="w"> </span>-type<span class="w"> </span>d<span class="w"> </span>-exec<span class="w"> </span>chmod<span class="w"> </span>g+w<span class="w"> </span><span class="o">{}</span><span class="w"> </span>+
+</code></pre></div>
+</li>
+<li>
+<p><strong>Stripe large files.</strong> Files of several GB are read faster when they are spread over
+  multiple storage targets. Set a progressive layout on a new folder before copying data
+  into it:</p>
+<div class="highlight"><pre><span></span><code>lfs<span class="w"> </span>setstripe<span class="w"> </span>-E<span class="w"> </span>4M<span class="w"> </span>-c<span class="w"> </span><span class="m">1</span><span class="w"> </span>-S<span class="w"> </span>1M<span class="w"> </span>-E<span class="w"> </span>64M<span class="w"> </span>-c<span class="w"> </span><span class="m">4</span><span class="w"> </span>-S<span class="w"> </span>1M<span class="w"> </span>-E<span class="w"> </span>-1<span class="w"> </span>-c<span class="w"> </span><span class="m">32</span><span class="w"> </span>-S<span class="w"> </span>4M<span class="w"> </span>&lt;folder&gt;
+</code></pre></div>
+</li>
+<li>
+<p><strong>Do not modify or delete other people's files.</strong> Contact the owner or the maintainer
+  listed above instead.</p>
+</li>
+</ul>
 <h2 id="input-data-pools">Input data pools<a class="headerlink" href="#input-data-pools" title="Permanent link">&para;</a></h2>
 <div class="tabbed-set tabbed-alternate" data-tabs="1:3"><input checked="checked" id="__tabbed_1_1" name="__tabbed_1" type="radio" /><input id="__tabbed_1_2" name="__tabbed_1" type="radio" /><input id="__tabbed_1_3" name="__tabbed_1" type="radio" /><div class="tabbed-labels"><label for="__tabbed_1_1">Santis</label><label for="__tabbed_1_2">Balfrin</label><label for="__tabbed_1_3">Euler</label></div>
 <div class="tabbed-content">
@@ -6493,7 +6561,7 @@ want to have your data added to the project, please contact
     <span class="md-icon" title="Last update">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M21 13.1c-.1 0-.3.1-.4.2l-1 1 2.1 2.1 1-1c.2-.2.2-.6 0-.8l-1.3-1.3c-.1-.1-.2-.2-.4-.2m-1.9 1.8-6.1 6V23h2.1l6.1-6.1zM12.5 7v5.2l4 2.4-1 1L11 13V7zM11 21.9c-5.1-.5-9-4.8-9-9.9C2 6.5 6.5 2 12 2c5.3 0 9.6 4.1 10 9.3-.3-.1-.6-.2-1-.2s-.7.1-1 .2C19.6 7.2 16.2 4 12 4c-4.4 0-8 3.6-8 8 0 4.1 3.1 7.5 7.1 7.9l-.1.2z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 6, 2026 02:16:33 UTC">December 6, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 9, 2026 15:30:21 UTC">December 9, 2026</span>
   </span>
 
     
@@ -6503,7 +6571,7 @@ want to have your data added to the project, please contact
     <span class="md-icon" title="Created">
       <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M14.47 15.08 11 13V7h1.5v5.25l3.08 1.83c-.41.28-.79.62-1.11 1m-1.39 4.84c-.36.05-.71.08-1.08.08-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8c0 .37-.03.72-.08 1.08.69.1 1.33.32 1.92.64.1-.56.16-1.13.16-1.72 0-5.5-4.5-10-10-10S2 6.5 2 12s4.47 10 10 10c.59 0 1.16-.06 1.72-.16-.32-.59-.54-1.23-.64-1.92M18 15v3h-3v2h3v3h2v-3h3v-2h-3v-3z"/></svg>
     </span>
-    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 6, 2026 02:16:33 UTC">December 6, 2026</span>
+    <span class="git-revision-date-localized-plugin git-revision-date-localized-plugin-date" title="December 9, 2026 15:30:21 UTC">December 9, 2026</span>
   </span>
 
     
