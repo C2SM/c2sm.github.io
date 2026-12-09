@@ -18,17 +18,22 @@ On Säntis, all ICON input and reference data is collected in the project `cws01
 
 !!! warning "Work in Progress"
 
-    The directory tree below is a rough outline of the planned structure. It is subject
-    to change and non-exhaustive. If you find data that is in the wrong place, or if you
+    The directory tree below outlines the current structure. It is subject to change
+    and non-exhaustive. If you find data that is in the wrong place, or if you
     want to have your data added to the project, please contact
     [Michael Jähn :material-open-in-new:](https://c2sm.ethz.ch/the-center/people/person-detail.html?persid=286091){:target="_blank"}. 
 
 ```text
 /capstor/store/cscs/userlab/cws01/
 ├── ci/                                      # CI
-│   ├── reference_data/                      # Reference data (hashed)
 │   ├── ci-python-image/                     # Squashfs file for Python environment
+│   ├── python_image_*/                      # Versioned Python environment images
+│   ├── reference_data -> ../pool/data/ICON/buildbot_data/ref/  # Reference data (hashed)
 │   └── testing-input-data/                  # Input data for CI (git lfs repo)
+├── icon-model/                              # Shared ICON builds
+│   ├── python/                              # Python interpreter for the builds
+│   ├── release-*-public/                    # ICON public releases
+│   └── squashfs/                            # ICON builds packed as squashfs images
 ├── input/                                   # All input data
 │   ├── cesm2icon/                           # CESM data for generating ICON boundary conditions
 │   ├── icon/                                # ICON-specific input
@@ -44,10 +49,11 @@ On Säntis, all ICON input and reference data is collected in the project `cws01
 │   │   │       │   ├── R02B05_0019/         # One folder per atmosphere grid
 │   │   │       │   │   ├── icon_grid_0019_R02B05_G.nc
 │   │   │       │   │   ├── aerosol_kinne/       # Aerosol climatologies
-│   │   │       │   │   │   └── r0100/           # One subfolder per data revision
+│   │   │       │   │   │   └── r0001/           # One subfolder per data revision
 │   │   │       │   │   ├── external_parameter/  # Surface and land-sea mask data
 │   │   │       │   │   ├── initial_conditions/  # Initial state of the atmosphere
 │   │   │       │   │   ├── ozone/               # Ozone datasets
+│   │   │       │   │   ├── ozone_old/           # Legacy ozone datasets
 │   │   │       │   │   └── sst_and_seaice/      # SST and sea-ice boundary conditions
 │   │   │       │   ├── 0033-0016/           # Atmosphere grid 0033 with ocean land-sea mask 0016
 │   │   │       │   │   ├── hd/              # Hydrological discharge
@@ -60,7 +66,6 @@ On Säntis, all ICON input and reference data is collected in the project `cws01
 │   │   │           ├── R02B10_0059/         # One folder per ocean grid
 │   │   │           │   ├── icon_grid_0059_R02B10_O.nc
 │   │   │           │   └── ocean/
-│   │   │           │       ├── hamocc/              # HAMOCC forcing (dust, nitrogen deposition)
 │   │   │           │       ├── initial_conditions/  # Initial state of the ocean
 │   │   │           │       └── restart/             # Ocean restarts used as initial state
 │   │   │           └── .../
@@ -75,20 +80,24 @@ On Säntis, all ICON input and reference data is collected in the project `cws01
 │   ├── misc/                                # Non-ICON input
 │   │   └── OMIP/                            # Ocean Model Intercomparison Project forcing
 │   └── muphys/                              # Input and reference output for muphys
-└── reference/                                # Reference datasets
-    ├── observations/                         # Ground-based or in-situ observations
-    │   └── eObs/                             # E-OBS daily gridded meteorological data for Europe
-    │       ├── eObs28.0/
-    │       ├── eObs29.0/
-    │       ├── eObs30.0/
-    │       └── eObs31.0/
-    ├── reanalysis/                           # Reanalysis datasets (e.g. ERA5)
-    │   ├── ERA5/                             # ERA5 data retrieved from CDS
-    │   └── dkrz/                             # Synced from DKRZ, ready-to-use for SPICE (CLM runs)
-    │       ├── ERA5/                         # ERA5 (updated as soon as new data is available)
-    │       └── ERAInterim/                   # ERAInterim (static)
-    ├── satellite/                            # Satellite observations for validation
-    └── model_comparisons/                    # Reference data from other models
+├── output/                                  # Shared model output
+├── pool/
+│   └── data/                                # Data pool of the ICON buildbot CI
+├── reference/                                # Reference datasets
+│   ├── observations/                         # Ground-based or in-situ observations
+│   │   └── eObs/                             # E-OBS daily gridded meteorological data for Europe
+│   │       ├── eObs28.0/
+│   │       ├── eObs29.0/
+│   │       ├── eObs30.0/
+│   │       └── eObs31.0/
+│   ├── reanalysis/                           # Reanalysis datasets (e.g. ERA5)
+│   │   ├── ERA5/                             # ERA5 data retrieved from CDS
+│   │   └── dkrz/                             # Synced from DKRZ, ready-to-use for SPICE (CLM runs)
+│   │       ├── ERA5/                         # ERA5 (updated as soon as new data is available)
+│   │       └── ERAInterim/                   # ERAInterim (static)
+│   ├── satellite/                            # Satellite observations for validation
+│   └── model_comparisons/                    # Reference data from other models
+└── uenvs/                                    # Software stack images (see README.md)
 ```
 
 ### Adding Data
