@@ -135,6 +135,16 @@ these rules when adding data:
     lfs setstripe -E 4M -c 1 -S 1M -E 64M -c 4 -S 1M -E -1 -c 32 -S 4M <folder>
     ```
 
+    The layout of a folder applies only to files created in it afterwards. Files moved
+    into it with `mv` keep their old layout. To restripe existing files in place (path,
+    owner and permissions stay the same), run the following on a transfer node (`xfer`
+    partition). It needs write access to the file and free quota of the file's size while
+    it runs:
+
+    ```shell
+    lfs migrate -E 4M -c 1 -S 1M -E 64M -c 4 -S 1M -E -1 -c 32 -S 4M <file>
+    ```
+
 - **Do not modify or delete other people's files.** Contact the owner or the maintainer
   listed above instead.
 
