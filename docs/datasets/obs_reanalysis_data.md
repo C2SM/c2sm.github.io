@@ -193,8 +193,8 @@
     /net/atmos/data/cerra/processed/v1/
     ```
 
-- Size: 8.25 TB :material-information-outline:{ title="last updated: 2026-12-05 04:06:12" }
-- Number of files: 2,363 :material-information-outline:{ title="last updated: 2026-12-05 04:06:12" }
+- Size: 8.25 TB :material-information-outline:{ title="last updated: 2026-12-12 04:06:56" }
+- Number of files: 2,363 :material-information-outline:{ title="last updated: 2026-12-12 04:06:56" }
 - Access: direct
 - Status: updated
 - Time period: 1985-2020
@@ -242,8 +242,8 @@
     /net/atmos/data/cerra-land/processed/v1/
     ```
 
-- Size: 1.77 TB :material-information-outline:{ title="last updated: 2026-12-05 04:06:18" }
-- Number of files: 1,215 :material-information-outline:{ title="last updated: 2026-12-05 04:06:18" }
+- Size: 1.77 TB :material-information-outline:{ title="last updated: 2026-12-12 04:06:56" }
+- Number of files: 1,215 :material-information-outline:{ title="last updated: 2026-12-12 04:06:56" }
 - Access: direct
 - Status: updated
 - Time period: 1985-2020
@@ -301,8 +301,8 @@
     /nfs/atmos/c2sm/era5/processed/
     ```
 
-- Size: 23.86 TB :material-information-outline:{ title="last updated: 2026-12-04 08:33:00" }
-- Number of files: 52,349 :material-information-outline:{ title="last updated: 2026-12-04 08:33:00" }
+- Size: 23.86 TB :material-information-outline:{ title="last updated: 2026-12-12 05:08:58" }
+- Number of files: 52,349 :material-information-outline:{ title="last updated: 2026-12-12 05:08:58" }
 - Access: direct
 - Status: updated
 - Time period: v1: 1940-2022, v2: 1980-2023, v3: 1940-present
@@ -353,8 +353,8 @@
     /net/atmos/data/era5-land_cds/processed/v1/
     ```
 
-- Size: 8.89 TB :material-information-outline:{ title="last updated: 2026-12-04 08:33:02" }
-- Number of files: 2,000 :material-information-outline:{ title="last updated: 2026-12-04 08:33:02" }
+- Size: 8.89 TB :material-information-outline:{ title="last updated: 2026-12-12 05:08:58" }
+- Number of files: 2,000 :material-information-outline:{ title="last updated: 2026-12-12 05:08:58" }
 - Access: direct
 - Status: updated
 - Time period: 1950-present
