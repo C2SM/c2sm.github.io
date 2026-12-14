@@ -33,14 +33,10 @@ flowchart TD
         TC --> LT[Local Testing] -.- CPU & GPU
         LT --> CI[Add Test Case to CI]
     end
-    subgraph INT["2 - Intermediate Scale Test"]
-        IT[Intermediate Scale Test] & LST[Longer small Scale Test]
+    subgraph LARGE["2 - Intermediate and Full Scale Tests"]
+        IT[Intermediate Scale Test] ==> FT[Full Scale Test]
     end
-    subgraph FULL["3 - Full Scale Test"]
-        direction LR
-        FT[Full Scale Test]
-    end
-    SMALL ==> INT ==> FULL
+    SMALL ==> LARGE
 ```
 
 ## 1. Small Scale Test Case
