@@ -53,6 +53,19 @@
   border-color: currentcolor;
 }
 
+/* Make the whole card clickable by stretching its link over it (one link per card) */
+.md-typeset .grid.cards > ul > li {
+  position: relative;
+}
+.md-typeset .grid.cards > ul > li a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+.md-typeset .grid.cards > ul > li:hover a {
+  color: var(--md-accent-fg-color);
+}
+
 /* The header has the page background, so light mode uses the blue logo */
 [data-md-color-scheme="c2sm-light"] .md-logo img {
   content: url("../assets/c2sm_logo_transparent.png");
