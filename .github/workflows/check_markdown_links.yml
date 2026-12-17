@@ -25,8 +25,9 @@ jobs:
           args: >-
             --verbose
             --no-progress
-            --timeout 30
+            --timeout 90
             --max-retries 3
+            --retry-wait-time 10
             --accept 200,202,204,301,302,401,403,429
             'docs/**/*.md'
           fail: true
