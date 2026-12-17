@@ -78,8 +78,32 @@
   color: var(--md-accent-fg-color);
 }
 
-/* The header has the page background, so light mode uses the blue logo */
-[data-md-color-scheme="c2sm-light"] .md-logo img {
+/* Solid header, distinct from the page: C2SM blue in light mode, navy in dark mode */
+.md-header {
+  --md-default-fg-color: #ffffff;
+  --md-default-fg-color--light: #ffffffe6;
+  --md-default-fg-color--lighter: #ffffff4d;
+  --md-default-fg-color--lightest: #ffffff26;
+  --md-default-bg-color: var(--c2sm-header-bg-color);
+  --md-default-bg-color--light: var(--c2sm-header-bg-color);
+}
+[data-md-color-scheme="c2sm-light"] {
+  --c2sm-header-bg-color: #1a6ca8;
+}
+[data-md-color-scheme="slate"] {
+  --c2sm-header-bg-color: #00407c;
+}
+
+/* Keep the tabs readable on the colored header */
+.md-tabs__link {
+  opacity: 0.9;
+}
+.md-tabs__item--active {
+  border-bottom-width: 0.15rem;
+}
+
+/* The mobile navigation drawer has the page background, so light mode uses the blue logo there */
+[data-md-color-scheme="c2sm-light"] .md-nav .md-logo img {
   content: url("../assets/c2sm_logo_transparent.png");
 }
 
