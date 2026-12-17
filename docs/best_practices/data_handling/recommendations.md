@@ -830,7 +830,7 @@ Additional resources:
 
 - [Why avoid non-commercial licenses? :material-open-in-new:](https://freedomdefined.org/Licenses/NC){:target="_blank"}
 
-- [Creative Commons and Open Science :material-open-in-new:](http://doi.org/10.5281/zenodo.840651){:target="_blank"}
+- [Creative Commons and Open Science :material-open-in-new:](https://doi.org/10.5281/zenodo.840651){:target="_blank"}
 
 #### 5.3.5 Recommended OSLs for software licenses
 
