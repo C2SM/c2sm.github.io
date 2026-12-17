@@ -68,6 +68,12 @@
   border-color: var(--md-primary-fg-color--light);
   box-shadow: 0 0 0 1px var(--md-primary-fg-color--light), 0 0.2rem 0.6rem #00305d33;
 }
+/* Dark mode needs a stronger fill and a glow, since shadows are not visible on navy */
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:is(:hover, :focus-within) {
+  background-color: color-mix(in srgb, var(--md-primary-fg-color) 60%, var(--md-default-bg-color));
+  border-color: var(--md-accent-fg-color);
+  box-shadow: 0 0 0 1px var(--md-accent-fg-color), 0 0 0.8rem #56abdf80;
+}
 .md-typeset .grid.cards > ul > li:is(:hover, :focus-within) a {
   color: var(--md-accent-fg-color);
 }
