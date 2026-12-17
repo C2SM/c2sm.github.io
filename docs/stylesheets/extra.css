@@ -22,7 +22,7 @@
 }
 
 /* Cards stand out from the tinted page */
-[data-md-color-scheme="c2sm-light"] .md-typeset .grid.cards > ul > li {
+[data-md-color-scheme="c2sm-light"] .md-typeset .grid.cards > ul > li:not(:hover, :focus-within) {
   background-color: #ffffff;
 }
 
@@ -62,7 +62,13 @@
   position: absolute;
   inset: 0;
 }
-.md-typeset .grid.cards > ul > li:hover a {
+/* Highlight the whole card on hover and keyboard focus */
+.md-typeset .grid.cards > ul > li:is(:hover, :focus-within) {
+  background-color: color-mix(in srgb, var(--md-primary-fg-color--light) 16%, var(--md-default-bg-color));
+  border-color: var(--md-primary-fg-color--light);
+  box-shadow: 0 0 0 1px var(--md-primary-fg-color--light), 0 0.2rem 0.6rem #00305d33;
+}
+.md-typeset .grid.cards > ul > li:is(:hover, :focus-within) a {
   color: var(--md-accent-fg-color);
 }
 
