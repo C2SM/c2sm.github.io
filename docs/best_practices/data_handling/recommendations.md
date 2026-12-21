@@ -770,11 +770,9 @@ information can be found
 
 When publishing a paper, which includes, e.g., plotting code in the
 supplemental material, this code should be provided with an open source
-license and prior to publication, needs to be registered at the ETH Data
-Archive (and subsequently approved by ETH Transfer). A list of projects
-registered at the ETH Data Archive can be found at
-[this
-link :material-open-in-new:](https://search.library.ethz.ch/primo-explore/search?query=any,exact,open%20source,AND&tab=default_tab&search_scope=data_archive&sortby=date&vid=DADS&lang=en_US&mode=advanced&offset=0){:target="_blank"}.
+license and prior to publication, needs to be registered at the
+[ETH Data Archive :material-open-in-new:](https://library.ethz.ch/en/collections-and-archives/archiving/digital-long-term-preservation/eth-data-archive.html){:target="_blank"}
+(and subsequently approved by ETH Transfer).
 Also, when sharing the software on download portals read the
 [ETH
 guideline​s :material-open-in-new:](https://transfer.ethz.ch/researchers/licensing-software/apps-download-portals.html){:target="_blank"}.
@@ -832,7 +830,7 @@ Additional resources:
 
 - [Why avoid non-commercial licenses? :material-open-in-new:](https://freedomdefined.org/Licenses/NC){:target="_blank"}
 
-- [Creative Commons and Open Science :material-open-in-new:](http://doi.org/10.5281/zenodo.840651){:target="_blank"}
+- [Creative Commons and Open Science :material-open-in-new:](https://doi.org/10.5281/zenodo.840651){:target="_blank"}
 
 #### 5.3.5 Recommended OSLs for software licenses
 

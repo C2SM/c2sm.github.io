@@ -1,45 +1,39 @@
 # C2SM User Landing Page
 
-## MkDocs
+## Zensical
 
-For full documentation visit [mkdocs.org](https://www.mkdocs.org).
-
-## Material for MkDocs
-
-For full documentation visit <https://squidfunk.github.io/mkdocs-material/>.
+The site is built with [Zensical](https://zensical.org), the successor of Material for MkDocs.
+The configuration lives in `zensical.toml`. For full documentation visit <https://zensical.org/docs/>.
 
 ### Quick Start
 
 > [!TIP]
 > You can also preview any open pull request at
 > [https://c2sm.github.io/pr-preview/pr-&lt;pr-id&gt;/](https://c2sm.github.io/pr-preview/pr-<pr-id>/)
-
-To quickly generate a view of the documentation clone this repository on your PC/laptop, then view the documentation in
-a browser run `./serve`:
+<!-- -->
 > [!IMPORTANT]
 > To run the serve script, you need to first install [uv](https://docs.astral.sh/uv/getting-started/installation/).
 
+Clone this repository on your PC/laptop, then run `./serve` to preview the documentation in a browser:
+
 ```console
-$ git clone git@github.com:${githubusername}/c2sm.github.io.git
-$ cd c2sm.github.io
+git clone git@github.com:C2SM/c2sm.github.io.git
+cd c2sm.github.io
 ./serve
-...
-INFO    -  [08:33:34] Serving on http://127.0.0.1:8000/
 ```
 
-This generates the documentation locally, which can be viewed using a local link, typically
-[http://127.0.0.1:8000/](http://127.0.0.1:8000/). The documentation will be rebuilt and the webpage reloaded when
-changed files are saved.
+The documentation is served at [http://localhost:8000/](http://localhost:8000/) and is rebuilt and reloaded
+when changed files are saved.
 
-To build the docs in a `site` sub-directory:
+To build the docs in a `site` sub-directory (as done in CI):
 
 ```bash
-./serve build
+./serve build --strict --clean
 ```
 
-### Using MkDocs Manually
+### Using Zensical Manually
 
-First install MkDocs
+Install the dependencies (Zensical needs Python 3.11 or newer):
 
 ```console
 python3 -m venv venv
@@ -49,23 +43,25 @@ pip install -r requirements.txt
 
 The following commands are available:
 
-* `mkdocs new [dir-name]` - Create a new project.
-* `mkdocs serve` - Start the live-reloading docs server (open second terminal to make changes).
-* `mkdocs build` - Build the documentation site.
-* `mkdocs -h` - Print help message and exit.
+* `zensical serve` - Start the live-reloading docs server.
+* `zensical build --strict --clean` - Build the documentation site and abort on warnings.
+* `zensical --help` - Print help message and exit.
 
 ## Project layout
 
-    mkdocs.yml    # The configuration file.
+    zensical.toml # The configuration file.
+    overrides/    # Template overrides (Plausible analytics).
     docs/
         index.md  # The documentation homepage.
+        SUMMARY.md  # The navigation (literate-nav).
+        posts/    # News posts shown on the homepage.
         ...       # Other markdown pages, images and other files.
 
 ## Markdown linting
 
 All Markdown files are checked with
 [markdownlint-cli2](https://github.com/DavidAnson/markdownlint-cli2) on every push and pull request.
-The rules are configured in `.markdownlint-cli2.yaml` and adapted to Material for MkDocs
+The rules are configured in `.markdownlint-cli2.yaml` and adapted to Zensical
 (4-space list indentation, admonitions, inline HTML elements, 120-character lines).
 The `SUMMARY.md` navigation files are excluded there as well.
 

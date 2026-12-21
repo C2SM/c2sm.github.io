@@ -1,4 +1,4 @@
-name: Test MkDocs Build
+name: Test Zensical Build
 
 on:
   pull_request:
@@ -13,16 +13,11 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
         with:
-          python-version: '3.x'
+          fetch-depth: 0 # Full history for the page revision dates
 
-      - name: Install dependencies
-        run: |
-          python -m pip install --upgrade pip
-          pip install -r requirements.txt
+      - name: Install uv
+        uses: astral-sh/setup-uv@v7
 
-      - name: Test MkDocs build
-        run: mkdocs build
+      - name: Test Zensical build
+        run: uv tool run --python '>=3.11' --with-requirements requirements.txt zensical build --strict --clean

@@ -1,18 +1,110 @@
+/* C2SM color scheme: shades of the logo blue (#56abdf) with a navy accent. All
+   text colors meet WCAG AA contrast on their background. */
 [data-md-color-scheme="c2sm-light"] {
-    --md-primary-bg-color:        #ffffff;
-    --md-primary-fg-color:        #339cdd;
+  --md-primary-fg-color: #1a6ca8;
+  --md-primary-fg-color--light: #56abdf;
+  --md-primary-fg-color--dark: #00305d;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #ffffffb3;
+  --md-accent-fg-color: #00305d;
+  --md-accent-fg-color--transparent: #00305d1a;
+  --md-accent-bg-color: #ffffff;
+  --md-accent-bg-color--light: #ffffffb3;
+  --md-typeset-a-color: #1a6ca8;
+  /* Light sky-blue page instead of plain white */
+  --md-default-bg-color: hsla(204, 60%, 96%, 1);
+  --md-default-bg-color--light: hsla(204, 60%, 96%, 0.7);
+  --md-default-bg-color--lighter: hsla(204, 60%, 96%, 0.3);
+  --md-default-bg-color--lightest: hsla(204, 60%, 96%, 0.12);
+  --md-code-bg-color: hsla(204, 45%, 91%, 1);
+  --md-code-bg-color--light: hsla(204, 45%, 91%, 0.9);
+  --md-code-bg-color--lighter: hsla(204, 45%, 91%, 0.54);
+}
+
+/* Cards stand out from the tinted page */
+[data-md-color-scheme="c2sm-light"] .md-typeset .grid.cards > ul > li:not(:hover, :focus-within) {
+  background-color: #ffffff;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 210deg;
+  --md-primary-fg-color: #1a6ca8;
+  --md-primary-fg-color--light: #56abdf;
+  --md-primary-fg-color--dark: #00305d;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: #ffffffb3;
+  --md-accent-fg-color: #b3dcf5;
+  --md-accent-fg-color--transparent: #b3dcf51a;
+  --md-accent-bg-color: #061a2e;
+  --md-accent-bg-color--light: #061a2eb3;
+  --md-typeset-a-color: #56abdf;
+  --md-default-bg-color: hsla(210, 65%, 10%, 1);
+  --md-default-bg-color--light: hsla(210, 65%, 10%, 0.54);
+  --md-default-bg-color--lighter: hsla(210, 65%, 10%, 0.26);
+  --md-default-bg-color--lightest: hsla(210, 65%, 10%, 0.07);
+  --md-code-bg-color: hsla(210, 50%, 15%, 1);
+  --md-code-bg-color--light: hsla(210, 50%, 15%, 0.9);
+  --md-code-bg-color--lighter: hsla(210, 50%, 15%, 0.54);
+  --md-footer-bg-color: hsla(210, 60%, 13%, 0.87);
+  --md-footer-bg-color--dark: hsla(210, 65%, 7%, 1);
+}
+[data-md-color-scheme="slate"] .md-typeset .md-button:not(:hover) {
+  color: var(--md-typeset-a-color);
+  border-color: currentcolor;
+}
+
+/* Make the whole card clickable by stretching its link over it (one link per card) */
+.md-typeset .grid.cards > ul > li {
+  position: relative;
+}
+.md-typeset .grid.cards > ul > li a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+/* Highlight the whole card on hover and keyboard focus */
+.md-typeset .grid.cards > ul > li:is(:hover, :focus-within) {
+  background-color: color-mix(in srgb, var(--md-primary-fg-color--light) 16%, var(--md-default-bg-color));
+  border-color: var(--md-primary-fg-color--light);
+  box-shadow: 0 0 0 1px var(--md-primary-fg-color--light), 0 0.2rem 0.6rem #00305d33;
+}
+/* Dark mode needs a stronger fill and a glow, since shadows are not visible on navy */
+[data-md-color-scheme="slate"] .md-typeset .grid.cards > ul > li:is(:hover, :focus-within) {
+  background-color: color-mix(in srgb, var(--md-primary-fg-color) 60%, var(--md-default-bg-color));
+  border-color: var(--md-accent-fg-color);
+  box-shadow: 0 0 0 1px var(--md-accent-fg-color), 0 0 0.8rem #56abdf80;
+}
+.md-typeset .grid.cards > ul > li:is(:hover, :focus-within) a {
+  color: var(--md-accent-fg-color);
+}
+
+/* Solid header, distinct from the page: C2SM blue in light mode, navy in dark mode */
+.md-header {
+  --md-default-fg-color: #ffffff;
+  --md-default-fg-color--light: #ffffffe6;
+  --md-default-fg-color--lighter: #ffffff4d;
+  --md-default-fg-color--lightest: #ffffff26;
+  --md-default-bg-color: var(--c2sm-header-bg-color);
+  --md-default-bg-color--light: var(--c2sm-header-bg-color);
+}
+[data-md-color-scheme="c2sm-light"] {
+  --c2sm-header-bg-color: #1a6ca8;
 }
 [data-md-color-scheme="slate"] {
-    --md-primary-fg-color:        #00305d;
-    --md-hue: 210;
+  --c2sm-header-bg-color: #00407c;
 }
-[data-md-color-scheme="slate"] .md-typeset .md-button {
-    color: #339cdd;
-    border-color: #339cdd;
+
+/* Keep the tabs readable on the colored header */
+.md-tabs__link {
+  opacity: 0.9;
 }
-[data-md-color-scheme="slate"] .md-typeset .md-button:hover {
-    color: #ffffff;
-    background-color: #339cdd;
+.md-tabs__item--active {
+  border-bottom-width: 0.15rem;
+}
+
+/* The mobile navigation drawer has the page background, so light mode uses the blue logo there */
+[data-md-color-scheme="c2sm-light"] .md-nav .md-logo img {
+  content: url("../assets/c2sm_logo_transparent.png");
 }
 
 [data-md-color-scheme=c2sm-light] img[src$="#only-dark"],
@@ -39,10 +131,12 @@
           mask-image: var(--md-admonition-icon--construction);
 }
 
-/* thead tr{ background-color: #00305d7f; } */
-thead tr{ background-color: rgb(from var(--md-primary-fg-color)r g b / 70%); }
-tbody tr:nth-child(even){ background-color: rgb(from var(--md-primary-fg-color)r g b / 50%); }
-tbody tr:nth-child(odd){ background-color: rgb(from var(--md-primary-fg-color)r g b / 20%); }
+/* Tables: solid header and light stripes, so that links stay readable */
+.md-typeset thead tr { background-color: var(--md-primary-fg-color); }
+.md-typeset thead th,
+.md-typeset thead th a { color: var(--md-primary-bg-color); }
+tbody tr:nth-child(even) { background-color: rgb(from var(--md-primary-fg-color--light) r g b / 14%); }
+tbody tr:nth-child(odd) { background-color: rgb(from var(--md-primary-fg-color--light) r g b / 6%); }
 
 table,
 thead,

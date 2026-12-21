@@ -1,6 +1,1 @@
-mkdocs
-mkdocs-material
-mkdocs-literate-nav
-mkdocs-linkcheck
-mkdocs-git-revision-date-localized-plugin
-material-plausible-plugin
+zensical>=0.1.6
