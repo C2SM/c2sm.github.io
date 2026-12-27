@@ -1,0 +1,113 @@
+[project]
+site_name = "C2SM User Landing Page"
+# The PR preview workflow overwrites this line with the preview URL.
+site_url = "https://c2sm.github.io/"
+repo_url = "https://github.com/C2SM/c2sm.github.io"
+repo_name = "C2SM/c2sm.github.io"
+edit_uri = "edit/main/docs/"
+docs_dir = "docs"
+site_dir = "site"
+extra_css = ["stylesheets/extra.css"]
+extra_javascript = [
+  "javascripts/mathjax.js",
+  "https://unpkg.com/mathjax@3.2.2/es5/tex-mml-chtml.js",
+]
+
+# Rendered by overrides/partials/integrations/analytics/plausible.html
+[project.extra.analytics]
+provider = "plausible"
+property = "c2sm.github.io"
+
+[project.theme]
+custom_dir = "overrides"
+language = "en"
+logo = "assets/c2sm_logo_white_transparent.png"
+favicon = "assets/favicon.ico"
+icon.repo = "fontawesome/brands/github"
+font.text = "Roboto"
+font.code = "Roboto Mono"
+features = [
+  "content.action.edit",
+  "content.code.annotate",
+  "content.code.copy",
+  "content.tabs.link",
+  "content.tooltips",
+  "navigation.indexes",
+  "navigation.instant",
+  "navigation.path",
+  "navigation.tabs",
+  "navigation.tabs.sticky",
+  "navigation.top",
+  "search.share",
+  "search.suggest",
+]
+
+# Colors are defined in docs/stylesheets/extra.css.
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "c2sm-light"
+primary = "custom"
+accent = "custom"
+toggle.icon = "material/brightness-7"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "material/brightness-4"
+toggle.name = "Switch to light mode"
+
+[project.markdown_extensions.abbr]
+[project.markdown_extensions.admonition]
+[project.markdown_extensions.attr_list]
+[project.markdown_extensions.def_list]
+[project.markdown_extensions.footnotes]
+[project.markdown_extensions.md_in_html]
+[project.markdown_extensions.tables]
+[project.markdown_extensions.toc]
+permalink = true
+[project.markdown_extensions.pymdownx.arithmatex]
+generic = true
+[project.markdown_extensions.pymdownx.caret]
+[project.markdown_extensions.pymdownx.critic]
+[project.markdown_extensions.pymdownx.details]
+[project.markdown_extensions.pymdownx.emoji]
+emoji_index = "zensical.extensions.emoji.twemoji"
+emoji_generator = "zensical.extensions.emoji.to_svg"
+[project.markdown_extensions.pymdownx.highlight]
+auto_title = false
+use_pygments = true
+anchor_linenums = true
+line_spans = "__span"
+pygments_lang_class = true
+[project.markdown_extensions.pymdownx.inlinehilite]
+[project.markdown_extensions.pymdownx.keys]
+[project.markdown_extensions.pymdownx.mark]
+[project.markdown_extensions.pymdownx.snippets]
+[project.markdown_extensions.pymdownx.superfences]
+custom_fences = [
+  { name = "mermaid", class = "mermaid", format = "pymdownx.superfences.fence_code_format" },
+]
+[project.markdown_extensions.pymdownx.tabbed]
+alternate_style = true
+[project.markdown_extensions.pymdownx.tasklist]
+custom_checkbox = true
+[project.markdown_extensions.pymdownx.tilde]
+
+[project.plugins.search]
+[project.plugins.literate-nav]
+nav_file = "SUMMARY.md"
+
+[project.plugins.git-revision-date-localized]
+enable_creation_date = true
+
+[project.plugins.blog]
+blog_dir = "."
+blog_toc = true
+archive = true
+archive_url_format = "{date}"
+categories_url_format = "category_{slug}"
+post_url_format = "{date}-{slug}"
+post_url_date_format = "yyyy-MM-dd"

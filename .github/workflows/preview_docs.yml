@@ -1,0 +1,40 @@
+name: Deploy PR previews
+
+on:
+  pull_request:
+    types:
+      - opened
+      - reopened
+      - synchronize
+      - closed
+
+concurrency: preview-${{ github.ref }}
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v4
+      with:
+        fetch-depth: 0 # Full history for the page revision dates
+
+    - name: Install uv
+      if: github.event.action != 'closed'
+      uses: astral-sh/setup-uv@v7
+
+    # zensical.toml cannot read environment variables, so the preview URL is written into it
+    - name: Build site
+      if: github.event.action != 'closed'
+      run: |
+        sed -i "s|^site_url = .*|site_url = \"https://c2sm.github.io/pr-preview/pr-${{ github.event.number }}/\"|" zensical.toml
+        uv tool run --python '>=3.11' --with-requirements requirements.txt zensical build --strict --clean
+
+    - name: Deploy preview
+      if: github.event.pull_request.head.repo.full_name == github.repository
+      uses: rossjrw/pr-preview-action@v1
+      with:
+        source-dir: ./site/
+        preview-branch: gh-pages
+        umbrella-dir: pr-preview
+        pages-base-url: c2sm.github.io
+        action: auto

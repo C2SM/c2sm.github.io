@@ -5,6 +5,7 @@
 ^https://cds\.climate\.copernicus\.eu
 ^https://climatedataguide\.ucar\.edu/climate-data/nasas-merra2-reanalysis
 ^https://code\.visualstudio\.com
+^https://code\.wsl\.ch
 ^https://doi\.org
 ^https://education\.github\.com/discount_requests
 ^https://egusphere\.copernicus\.org
@@ -30,6 +31,7 @@
 ^https://rmets\.onlinelibrary\.wiley\.com
 ^https://scicomp\.ethz\.ch/wiki
 ^https://wiki\.iac\.ethz\.ch
+^https://www\.envidat\.ch
 ^https://www.nccs.admin.ch/nccs/en/home/climate-change-and-impacts/swiss-climate-change-scenarios.html
 ^https://www\.clm-community\.eu
 ^https://www\.doaj\.org
@@ -37,5 +39,8 @@
 ^https://www\.gnu\.org
 ^https://www\.re3data\.org
 ^https://www\.research-collection\.ethz\.ch
+^https://www\.slf\.ch
+^https://www\.wcrp-climate\.org
+^https://www\.wsl\.ch
 ^https://zenodo\.org
 agupubs\.onlinelibrary\.wiley\.com
